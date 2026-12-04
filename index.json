@@ -78,7 +78,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-poses.json",
         "mirrors": {
-          "gitee": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas/raw/main/galleries/ruic-poses.json",
+          "gitee": "https://handraw-style.com/static/client/galleries/ruic-poses-v1.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-poses.json"
         },
         "upstreamUrl": "https://github.com/yang0/handraw-gallery-ruic-poseatlas",
