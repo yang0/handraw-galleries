@@ -136,6 +136,85 @@
         "upstreamUrl": "https://github.com/yang0/handraw-gallery-ruic-poseatlas",
         "mirrorUrl": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas"
       }
+    },
+    {
+      "id": "hanfu-poses",
+      "version": "1.0.0",
+      "name": "汉服姿态图鉴",
+      "nameEn": "Hanfu Poses",
+      "badge": "163组 × 5视角+拟拍",
+      "description": "形与衣 · 163 组古风人物姿态 × 5 视角（正面/斜侧/侧面/俯拍/仰拍）与拟拍示例参考，支持精确选角度入图。",
+      "author": "ban-ge",
+      "license": "MIT",
+      "homepage": "https://github.com/ban-ge/hanfu-pose",
+      "categories": ["pose"],
+      "labels": ["official-curated", "open-source", "local-only", "multi-variant"],
+      "multiVariant": true,
+      "localOnly": true,
+      "promptRole": "pose",
+      "supportsRefImage": true,
+      "source": {
+        "type": "json",
+        "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-poses.json",
+        "mirrors": {
+          "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/hanfu-pose/hanfu-poses.json",
+          "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-poses.json"
+        },
+        "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
+        "mirrorUrl": "https://gitee.com/yang02010/handraw-galleries"
+      }
+    },
+    {
+      "id": "hanfu-costumes",
+      "version": "1.0.0",
+      "name": "汉服衣装图鉴",
+      "nameEn": "Hanfu Costumes",
+      "badge": "309 套服饰",
+      "description": "形与衣 · 309 套历代汉服与内搭参考（覆盖秦汉唐宋元明清等朝代），自带详细形制与配色描述，适合固定古风穿搭。",
+      "author": "ban-ge",
+      "license": "MIT",
+      "homepage": "https://github.com/ban-ge/hanfu-pose",
+      "categories": ["costume"],
+      "labels": ["official-curated", "open-source", "local-only"],
+      "localOnly": true,
+      "promptRole": "costume",
+      "supportsRefImage": true,
+      "source": {
+        "type": "json",
+        "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-costumes.json",
+        "mirrors": {
+          "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/hanfu-pose/hanfu-costumes.json",
+          "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-costumes.json"
+        },
+        "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
+        "mirrorUrl": "https://gitee.com/yang02010/handraw-galleries"
+      }
+    },
+    {
+      "id": "hanfu-heads",
+      "version": "1.0.0",
+      "name": "汉服发饰图鉴",
+      "nameEn": "Hanfu Hairstyles & Headwear",
+      "badge": "182 组发饰",
+      "description": "形与衣 · 182 组历代汉服发型与头饰单品参考，按朝代分类，适合固定古风人物发型与发饰细节。",
+      "author": "ban-ge",
+      "license": "MIT",
+      "homepage": "https://github.com/ban-ge/hanfu-pose",
+      "categories": ["portrait"],
+      "labels": ["official-curated", "open-source", "local-only"],
+      "localOnly": true,
+      "promptRole": "face",
+      "supportsRefImage": true,
+      "source": {
+        "type": "json",
+        "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-heads.json",
+        "mirrors": {
+          "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/hanfu-pose/hanfu-heads.json",
+          "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-heads.json"
+        },
+        "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
+        "mirrorUrl": "https://gitee.com/yang02010/handraw-galleries"
+      }
     }
   ]
 }

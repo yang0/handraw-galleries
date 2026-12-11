@@ -19,6 +19,9 @@
 | `ruic-poses` | 姿态图鉴（288组 × 5视角） | `pose` | `json`（标准多变体） | `1.0.0` | MIT | [GitHub](https://github.com/yang0/handraw-gallery-ruic-poseatlas) / [Gitee](https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas) |
 | `ruic-costumes` | 衣装图鉴（1,407 套服饰） | `costume` | `json`（标准清单） | `1.0.0` | MIT | [GitHub](https://github.com/yang0/handraw-gallery-ruic-poseatlas) / [Gitee](https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas) |
 | `ruic-faces` | 人像图鉴（1,499 张人像） | `portrait` | `json`（标准清单） | `1.0.0` | MIT | [GitHub](https://github.com/yang0/handraw-gallery-ruic-poseatlas) / [Gitee](https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas) |
+| `hanfu-poses` | 汉服姿态图鉴（163组 × 5视角+拟拍） | `pose` | `json`（标准多变体） | `1.0.0` | MIT | [ban-ge/hanfu-pose](https://github.com/ban-ge/hanfu-pose)（[清单](galleries/hanfu-pose/hanfu-poses.json)） |
+| `hanfu-costumes` | 汉服衣装图鉴（309 套服饰） | `costume` | `json`（标准清单） | `1.0.0` | MIT | [ban-ge/hanfu-pose](https://github.com/ban-ge/hanfu-pose)（[清单](galleries/hanfu-pose/hanfu-costumes.json)） |
+| `hanfu-heads` | 汉服发饰图鉴（182 组发饰） | `portrait` | `json`（标准清单） | `1.0.0` | MIT | [ban-ge/hanfu-pose](https://github.com/ban-ge/hanfu-pose)（[清单](galleries/hanfu-pose/hanfu-heads.json)） |
 
 ## 如何提交新图库（PR 投稿）
 
