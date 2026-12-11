@@ -1,20 +1,21 @@
 {
   "format": 1,
   "id": "hanfu-costumes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "汉服衣装图鉴",
   "nameEn": "Hanfu Costumes",
-  "description": "形与衣 · 309 套历代汉服与内搭参考（覆盖秦汉唐宋元明清等朝代），自带详细形制与配色描述（MIT 开源）。",
+  "description": "形与衣 · 309 套历代汉服与内搭参考（覆盖秦汉唐宋元明清等朝代），自带详细形制与配色描述（CC-BY-4.0）。",
   "icon": "👘",
   "author": "ban-ge",
-  "license": "MIT",
+  "license": "CC-BY-4.0",
   "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
   "promptRole": "costume",
   "supportsRefImage": true,
   "localOnly": true,
   "multiVariant": false,
-  "imageBaseUrl": "https://raw.githubusercontent.com/ban-ge/hanfu-pose/ad30a9c8c683511ddc931e592a66d1bb4ccbed05/",
+  "imageBaseUrl": "https://gitee.com/yang02010/hanfu-pose-costumes/raw/main/",
   "imageMirrors": {
+    "gitee": "https://gitee.com/yang02010/hanfu-pose-costumes/raw/main/",
     "github": "https://raw.githubusercontent.com/ban-ge/hanfu-pose/ad30a9c8c683511ddc931e592a66d1bb4ccbed05/"
   },
   "items": [
@@ -36,7 +37,7 @@
       "remoteThumb": "assets/costume/C001/front.png",
       "remoteImage": "assets/costume/C001/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-001",
         "kind": "costume",
@@ -68,7 +69,7 @@
       "remoteThumb": "assets/costume/C002-garment-only/front.png",
       "remoteImage": "assets/costume/C002-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-001",
         "kind": "costume",
@@ -99,7 +100,7 @@
       "remoteThumb": "assets/costume/C003/front.png",
       "remoteImage": "assets/costume/C003/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-001",
         "kind": "costume",
@@ -129,7 +130,7 @@
       "remoteThumb": "assets/costume/C004/front.png",
       "remoteImage": "assets/costume/C004/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-002",
         "kind": "costume",
@@ -161,7 +162,7 @@
       "remoteThumb": "assets/costume/C005/front.png",
       "remoteImage": "assets/costume/C005/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-002",
         "kind": "costume",
@@ -191,7 +192,7 @@
       "remoteThumb": "assets/costume/C006/front.png",
       "remoteImage": "assets/costume/C006/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-003",
         "kind": "costume",
@@ -221,7 +222,7 @@
       "remoteThumb": "assets/costume/C007/front.png",
       "remoteImage": "assets/costume/C007/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-003",
         "kind": "costume",
@@ -254,7 +255,7 @@
       "remoteThumb": "assets/costume/C008/front.png",
       "remoteImage": "assets/costume/C008/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-001",
         "kind": "costume",
@@ -284,7 +285,7 @@
       "remoteThumb": "assets/costume/C009/front.png",
       "remoteImage": "assets/costume/C009/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-004",
         "kind": "costume",
@@ -314,7 +315,7 @@
       "remoteThumb": "assets/costume/C010/front.png",
       "remoteImage": "assets/costume/C010/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-005",
         "kind": "costume",
@@ -344,7 +345,7 @@
       "remoteThumb": "assets/costume/C011-recrop/front.png",
       "remoteImage": "assets/costume/C011-recrop/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-006",
         "kind": "costume",
@@ -375,7 +376,7 @@
       "remoteThumb": "assets/costume/C012/front.png",
       "remoteImage": "assets/costume/C012/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-007",
         "kind": "costume",
@@ -405,7 +406,7 @@
       "remoteThumb": "assets/costume/C013-recrop/front.png",
       "remoteImage": "assets/costume/C013-recrop/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-008",
         "kind": "costume",
@@ -436,7 +437,7 @@
       "remoteThumb": "assets/costume/C014-garment-only/front.png",
       "remoteImage": "assets/costume/C014-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-002",
         "kind": "costume",
@@ -466,7 +467,7 @@
       "remoteThumb": "assets/costume/C015-garment-only/front.png",
       "remoteImage": "assets/costume/C015-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-003",
         "kind": "costume",
@@ -496,7 +497,7 @@
       "remoteThumb": "assets/costume/C016/front.png",
       "remoteImage": "assets/costume/C016/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-004",
         "kind": "costume",
@@ -526,7 +527,7 @@
       "remoteThumb": "assets/costume/C017/front.png",
       "remoteImage": "assets/costume/C017/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-005",
         "kind": "costume",
@@ -556,7 +557,7 @@
       "remoteThumb": "assets/costume/C018/front.png",
       "remoteImage": "assets/costume/C018/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-006",
         "kind": "costume",
@@ -588,7 +589,7 @@
       "remoteThumb": "assets/costume/C019-song-pure/front.png",
       "remoteImage": "assets/costume/C019-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-002",
         "kind": "costume",
@@ -620,7 +621,7 @@
       "remoteThumb": "assets/costume/C020-song-pure/front.png",
       "remoteImage": "assets/costume/C020-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-003",
         "kind": "costume",
@@ -653,7 +654,7 @@
       "remoteThumb": "assets/costume/C021-song-pure/front.png",
       "remoteImage": "assets/costume/C021-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-001",
         "kind": "costume",
@@ -685,7 +686,7 @@
       "remoteThumb": "assets/costume/C022-song-pure/front.png",
       "remoteImage": "assets/costume/C022-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-002",
         "kind": "costume",
@@ -717,7 +718,7 @@
       "remoteThumb": "assets/costume/C023-song-pure/front.png",
       "remoteImage": "assets/costume/C023-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-003",
         "kind": "costume",
@@ -748,7 +749,7 @@
       "remoteThumb": "assets/costume/C024-song-pure/front.png",
       "remoteImage": "assets/costume/C024-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-004",
         "kind": "costume",
@@ -780,7 +781,7 @@
       "remoteThumb": "assets/costume/C025-song-pure/front.png",
       "remoteImage": "assets/costume/C025-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-005",
         "kind": "costume",
@@ -810,7 +811,7 @@
       "remoteThumb": "assets/costume/C026-song-pure/front.png",
       "remoteImage": "assets/costume/C026-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-006",
         "kind": "costume",
@@ -842,7 +843,7 @@
       "remoteThumb": "assets/costume/C027-garment-only/front.png",
       "remoteImage": "assets/costume/C027-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-004",
         "kind": "costume",
@@ -873,7 +874,7 @@
       "remoteThumb": "assets/costume/C028-garment-only/front.png",
       "remoteImage": "assets/costume/C028-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-005",
         "kind": "costume",
@@ -903,7 +904,7 @@
       "remoteThumb": "assets/costume/C029-song-pure/front.png",
       "remoteImage": "assets/costume/C029-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-007",
         "kind": "costume",
@@ -934,7 +935,7 @@
       "remoteThumb": "assets/costume/C030-ming-pure/front.png",
       "remoteImage": "assets/costume/C030-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-007",
         "kind": "costume",
@@ -964,7 +965,7 @@
       "remoteThumb": "assets/costume/C031-song-pure/front.png",
       "remoteImage": "assets/costume/C031-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-008",
         "kind": "costume",
@@ -995,7 +996,7 @@
       "remoteThumb": "assets/costume/C032-ming-pure/front.png",
       "remoteImage": "assets/costume/C032-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-008",
         "kind": "costume",
@@ -1026,7 +1027,7 @@
       "remoteThumb": "assets/costume/C033-garment-only/front.png",
       "remoteImage": "assets/costume/C033-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-006",
         "kind": "costume",
@@ -1056,7 +1057,7 @@
       "remoteThumb": "assets/costume/C034-garment-only/front.png",
       "remoteImage": "assets/costume/C034-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-007",
         "kind": "costume",
@@ -1087,7 +1088,7 @@
       "remoteThumb": "assets/costume/C035-garment-only/front.png",
       "remoteImage": "assets/costume/C035-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-008",
         "kind": "costume",
@@ -1118,7 +1119,7 @@
       "remoteThumb": "assets/costume/C036-garment-only/front.png",
       "remoteImage": "assets/costume/C036-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-009",
         "kind": "costume",
@@ -1149,7 +1150,7 @@
       "remoteThumb": "assets/costume/C037-garment-only/front.png",
       "remoteImage": "assets/costume/C037-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-010",
         "kind": "costume",
@@ -1180,7 +1181,7 @@
       "remoteThumb": "assets/costume/C038-garment-only/front.png",
       "remoteImage": "assets/costume/C038-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-011",
         "kind": "costume",
@@ -1211,7 +1212,7 @@
       "remoteThumb": "assets/costume/C039-garment-only/front.png",
       "remoteImage": "assets/costume/C039-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-012",
         "kind": "costume",
@@ -1241,7 +1242,7 @@
       "remoteThumb": "assets/costume/C040-garment-only/front.png",
       "remoteImage": "assets/costume/C040-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-013",
         "kind": "costume",
@@ -1272,7 +1273,7 @@
       "remoteThumb": "assets/costume/C041-garment-only/front.png",
       "remoteImage": "assets/costume/C041-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-014",
         "kind": "costume",
@@ -1303,7 +1304,7 @@
       "remoteThumb": "assets/costume/C042-garment-only/front.png",
       "remoteImage": "assets/costume/C042-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-015",
         "kind": "costume",
@@ -1334,7 +1335,7 @@
       "remoteThumb": "assets/costume/C043-garment-only/front.png",
       "remoteImage": "assets/costume/C043-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-016",
         "kind": "costume",
@@ -1364,7 +1365,7 @@
       "remoteThumb": "assets/costume/C044-garment-only/front.png",
       "remoteImage": "assets/costume/C044-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-017",
         "kind": "costume",
@@ -1395,7 +1396,7 @@
       "remoteThumb": "assets/costume/C045-garment-only/front.png",
       "remoteImage": "assets/costume/C045-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-018",
         "kind": "costume",
@@ -1426,7 +1427,7 @@
       "remoteThumb": "assets/costume/C046-garment-only/front.png",
       "remoteImage": "assets/costume/C046-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-019",
         "kind": "costume",
@@ -1457,7 +1458,7 @@
       "remoteThumb": "assets/costume/C047-garment-only/front.png",
       "remoteImage": "assets/costume/C047-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-020",
         "kind": "costume",
@@ -1489,7 +1490,7 @@
       "remoteThumb": "assets/costume/C048-garment-only/front.png",
       "remoteImage": "assets/costume/C048-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-021",
         "kind": "costume",
@@ -1520,7 +1521,7 @@
       "remoteThumb": "assets/costume/C049-garment-only/front.png",
       "remoteImage": "assets/costume/C049-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-022",
         "kind": "costume",
@@ -1550,7 +1551,7 @@
       "remoteThumb": "assets/costume/C050-garment-only/front.png",
       "remoteImage": "assets/costume/C050-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-023",
         "kind": "costume",
@@ -1581,7 +1582,7 @@
       "remoteThumb": "assets/costume/C051-garment-only/front.png",
       "remoteImage": "assets/costume/C051-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-024",
         "kind": "costume",
@@ -1612,7 +1613,7 @@
       "remoteThumb": "assets/costume/C052-garment-only-v2/front.png",
       "remoteImage": "assets/costume/C052-garment-only-v2/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-025",
         "kind": "costume",
@@ -1643,7 +1644,7 @@
       "remoteThumb": "assets/costume/C053-garment-only/front.png",
       "remoteImage": "assets/costume/C053-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-026",
         "kind": "costume",
@@ -1674,7 +1675,7 @@
       "remoteThumb": "assets/costume/C054-garment-only/front.png",
       "remoteImage": "assets/costume/C054-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-027",
         "kind": "costume",
@@ -1705,7 +1706,7 @@
       "remoteThumb": "assets/costume/C055-garment-only/front.png",
       "remoteImage": "assets/costume/C055-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-028",
         "kind": "costume",
@@ -1736,7 +1737,7 @@
       "remoteThumb": "assets/costume/C056-garment-only/front.png",
       "remoteImage": "assets/costume/C056-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-029",
         "kind": "costume",
@@ -1766,7 +1767,7 @@
       "remoteThumb": "assets/costume/C057-garment-only/front.png",
       "remoteImage": "assets/costume/C057-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-030",
         "kind": "costume",
@@ -1798,7 +1799,7 @@
       "remoteThumb": "assets/costume/C058-garment-only/front.png",
       "remoteImage": "assets/costume/C058-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-031",
         "kind": "costume",
@@ -1829,7 +1830,7 @@
       "remoteThumb": "assets/costume/C059-garment-only/front.png",
       "remoteImage": "assets/costume/C059-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-032",
         "kind": "costume",
@@ -1860,7 +1861,7 @@
       "remoteThumb": "assets/costume/C060-garment-only/front.png",
       "remoteImage": "assets/costume/C060-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-033",
         "kind": "costume",
@@ -1891,7 +1892,7 @@
       "remoteThumb": "assets/costume/C061-garment-only/front.png",
       "remoteImage": "assets/costume/C061-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-034",
         "kind": "costume",
@@ -1922,7 +1923,7 @@
       "remoteThumb": "assets/costume/C062-garment-only/front.png",
       "remoteImage": "assets/costume/C062-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-035",
         "kind": "costume",
@@ -1955,7 +1956,7 @@
       "remoteThumb": "assets/costume/C063-garment-only/front.png",
       "remoteImage": "assets/costume/C063-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-036",
         "kind": "costume",
@@ -1986,7 +1987,7 @@
       "remoteThumb": "assets/costume/C064-garment-only/front.png",
       "remoteImage": "assets/costume/C064-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-037",
         "kind": "costume",
@@ -2017,7 +2018,7 @@
       "remoteThumb": "assets/costume/C065-garment-only/front.png",
       "remoteImage": "assets/costume/C065-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-038",
         "kind": "costume",
@@ -2048,7 +2049,7 @@
       "remoteThumb": "assets/costume/C066-garment-only/front.png",
       "remoteImage": "assets/costume/C066-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-039",
         "kind": "costume",
@@ -2078,7 +2079,7 @@
       "remoteThumb": "assets/costume/C067-garment-only/front.png",
       "remoteImage": "assets/costume/C067-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-040",
         "kind": "costume",
@@ -2110,7 +2111,7 @@
       "remoteThumb": "assets/costume/C068-garment-only/front.png",
       "remoteImage": "assets/costume/C068-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-041",
         "kind": "costume",
@@ -2141,7 +2142,7 @@
       "remoteThumb": "assets/costume/C069-garment-only/front.png",
       "remoteImage": "assets/costume/C069-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-042",
         "kind": "costume",
@@ -2171,7 +2172,7 @@
       "remoteThumb": "assets/costume/C070-garment-only/front.png",
       "remoteImage": "assets/costume/C070-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-043",
         "kind": "costume",
@@ -2202,7 +2203,7 @@
       "remoteThumb": "assets/costume/C071-garment-only/front.png",
       "remoteImage": "assets/costume/C071-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-044",
         "kind": "costume",
@@ -2234,7 +2235,7 @@
       "remoteThumb": "assets/costume/C072-completion-v2/front.png",
       "remoteImage": "assets/costume/C072-completion-v2/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-045",
         "kind": "costume",
@@ -2264,7 +2265,7 @@
       "remoteThumb": "assets/costume/C073-completion-v2/front.png",
       "remoteImage": "assets/costume/C073-completion-v2/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-046",
         "kind": "costume",
@@ -2294,7 +2295,7 @@
       "remoteThumb": "assets/costume/C074-completion/front.png",
       "remoteImage": "assets/costume/C074-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-047",
         "kind": "costume",
@@ -2324,7 +2325,7 @@
       "remoteThumb": "assets/costume/C075-completion/front.png",
       "remoteImage": "assets/costume/C075-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-048",
         "kind": "costume",
@@ -2354,7 +2355,7 @@
       "remoteThumb": "assets/costume/C076-completion/front.png",
       "remoteImage": "assets/costume/C076-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-049",
         "kind": "costume",
@@ -2384,7 +2385,7 @@
       "remoteThumb": "assets/costume/C077-completion/front.png",
       "remoteImage": "assets/costume/C077-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-050",
         "kind": "costume",
@@ -2415,7 +2416,7 @@
       "remoteThumb": "assets/costume/C078-completion/front.png",
       "remoteImage": "assets/costume/C078-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-051",
         "kind": "costume",
@@ -2445,7 +2446,7 @@
       "remoteThumb": "assets/costume/C079-completion/front.png",
       "remoteImage": "assets/costume/C079-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-052",
         "kind": "costume",
@@ -2475,7 +2476,7 @@
       "remoteThumb": "assets/costume/C080-completion/front.png",
       "remoteImage": "assets/costume/C080-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-053",
         "kind": "costume",
@@ -2505,7 +2506,7 @@
       "remoteThumb": "assets/costume/C081-completion/front.png",
       "remoteImage": "assets/costume/C081-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-054",
         "kind": "costume",
@@ -2535,7 +2536,7 @@
       "remoteThumb": "assets/costume/C082-completion/front.png",
       "remoteImage": "assets/costume/C082-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-055",
         "kind": "costume",
@@ -2565,7 +2566,7 @@
       "remoteThumb": "assets/costume/C083-completion/front.png",
       "remoteImage": "assets/costume/C083-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-056",
         "kind": "costume",
@@ -2595,7 +2596,7 @@
       "remoteThumb": "assets/costume/C084-completion/front.png",
       "remoteImage": "assets/costume/C084-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-057",
         "kind": "costume",
@@ -2625,7 +2626,7 @@
       "remoteThumb": "assets/costume/C085-completion/front.png",
       "remoteImage": "assets/costume/C085-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-058",
         "kind": "costume",
@@ -2655,7 +2656,7 @@
       "remoteThumb": "assets/costume/C086-completion/front.png",
       "remoteImage": "assets/costume/C086-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-059",
         "kind": "costume",
@@ -2685,7 +2686,7 @@
       "remoteThumb": "assets/costume/C087-completion/front.png",
       "remoteImage": "assets/costume/C087-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-060",
         "kind": "costume",
@@ -2715,7 +2716,7 @@
       "remoteThumb": "assets/costume/C088-completion/front.png",
       "remoteImage": "assets/costume/C088-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-061",
         "kind": "costume",
@@ -2745,7 +2746,7 @@
       "remoteThumb": "assets/costume/C089-completion/front.png",
       "remoteImage": "assets/costume/C089-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-062",
         "kind": "costume",
@@ -2777,7 +2778,7 @@
       "remoteThumb": "assets/costume/C090-completion/front.png",
       "remoteImage": "assets/costume/C090-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-063",
         "kind": "costume",
@@ -2807,7 +2808,7 @@
       "remoteThumb": "assets/costume/C091-completion/front.png",
       "remoteImage": "assets/costume/C091-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-064",
         "kind": "costume",
@@ -2837,7 +2838,7 @@
       "remoteThumb": "assets/costume/C092-completion/front.png",
       "remoteImage": "assets/costume/C092-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-065",
         "kind": "costume",
@@ -2867,7 +2868,7 @@
       "remoteThumb": "assets/costume/C093-completion/front.png",
       "remoteImage": "assets/costume/C093-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-066",
         "kind": "costume",
@@ -2898,7 +2899,7 @@
       "remoteThumb": "assets/costume/C094-completion/front.png",
       "remoteImage": "assets/costume/C094-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-067",
         "kind": "costume",
@@ -2928,7 +2929,7 @@
       "remoteThumb": "assets/costume/C095-completion/front.png",
       "remoteImage": "assets/costume/C095-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-068",
         "kind": "costume",
@@ -2958,7 +2959,7 @@
       "remoteThumb": "assets/costume/C096-completion/front.png",
       "remoteImage": "assets/costume/C096-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-069",
         "kind": "costume",
@@ -2988,7 +2989,7 @@
       "remoteThumb": "assets/costume/C097-completion/front.png",
       "remoteImage": "assets/costume/C097-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-070",
         "kind": "costume",
@@ -3018,7 +3019,7 @@
       "remoteThumb": "assets/costume/C098-completion/front.png",
       "remoteImage": "assets/costume/C098-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-071",
         "kind": "costume",
@@ -3050,7 +3051,7 @@
       "remoteThumb": "assets/costume/C099-completion/front.png",
       "remoteImage": "assets/costume/C099-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-072",
         "kind": "costume",
@@ -3080,7 +3081,7 @@
       "remoteThumb": "assets/costume/C100-completion/front.png",
       "remoteImage": "assets/costume/C100-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-073",
         "kind": "costume",
@@ -3110,7 +3111,7 @@
       "remoteThumb": "assets/costume/C101-completion/front.png",
       "remoteImage": "assets/costume/C101-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-074",
         "kind": "costume",
@@ -3140,7 +3141,7 @@
       "remoteThumb": "assets/costume/C102-completion/front.png",
       "remoteImage": "assets/costume/C102-completion/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-075",
         "kind": "costume",
@@ -3172,7 +3173,7 @@
       "remoteThumb": "assets/costume/C103-song-pure/front.png",
       "remoteImage": "assets/costume/C103-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-004",
         "kind": "costume",
@@ -3205,7 +3206,7 @@
       "remoteThumb": "assets/costume/C104-song-pure/front.png",
       "remoteImage": "assets/costume/C104-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-009",
         "kind": "costume",
@@ -3238,7 +3239,7 @@
       "remoteThumb": "assets/costume/C105-song-pure/front.png",
       "remoteImage": "assets/costume/C105-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-005",
         "kind": "costume",
@@ -3270,7 +3271,7 @@
       "remoteThumb": "assets/costume/C106-song-pure/front.png",
       "remoteImage": "assets/costume/C106-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-010",
         "kind": "costume",
@@ -3303,7 +3304,7 @@
       "remoteThumb": "assets/costume/C107-song-pure/front.png",
       "remoteImage": "assets/costume/C107-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-011",
         "kind": "costume",
@@ -3336,7 +3337,7 @@
       "remoteThumb": "assets/costume/C108-song-pure/front.png",
       "remoteImage": "assets/costume/C108-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-012",
         "kind": "costume",
@@ -3368,7 +3369,7 @@
       "remoteThumb": "assets/costume/C109-song-pure/front.png",
       "remoteImage": "assets/costume/C109-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-013",
         "kind": "costume",
@@ -3402,7 +3403,7 @@
       "remoteThumb": "assets/costume/C110-song-pure/front.png",
       "remoteImage": "assets/costume/C110-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-014",
         "kind": "costume",
@@ -3435,7 +3436,7 @@
       "remoteThumb": "assets/costume/C111-song-pure/front.png",
       "remoteImage": "assets/costume/C111-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-006",
         "kind": "costume",
@@ -3468,7 +3469,7 @@
       "remoteThumb": "assets/costume/C112-song-pure/front.png",
       "remoteImage": "assets/costume/C112-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-015",
         "kind": "costume",
@@ -3501,7 +3502,7 @@
       "remoteThumb": "assets/costume/C113-song-pure/front.png",
       "remoteImage": "assets/costume/C113-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-016",
         "kind": "costume",
@@ -3533,7 +3534,7 @@
       "remoteThumb": "assets/costume/C114-ming-pure/front.png",
       "remoteImage": "assets/costume/C114-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-009",
         "kind": "costume",
@@ -3565,7 +3566,7 @@
       "remoteThumb": "assets/costume/C115-ming-pure/front.png",
       "remoteImage": "assets/costume/C115-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-010",
         "kind": "costume",
@@ -3598,7 +3599,7 @@
       "remoteThumb": "assets/costume/C116-ming-pure/front.png",
       "remoteImage": "assets/costume/C116-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-007",
         "kind": "costume",
@@ -3629,7 +3630,7 @@
       "remoteThumb": "assets/costume/C117-ming-pure/front.png",
       "remoteImage": "assets/costume/C117-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-008",
         "kind": "costume",
@@ -3662,7 +3663,7 @@
       "remoteThumb": "assets/costume/C118-ming-pure/front.png",
       "remoteImage": "assets/costume/C118-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-026",
         "kind": "costume",
@@ -3695,7 +3696,7 @@
       "remoteThumb": "assets/costume/C119-ming-pure/front.png",
       "remoteImage": "assets/costume/C119-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-010",
         "kind": "costume",
@@ -3728,7 +3729,7 @@
       "remoteThumb": "assets/costume/C120-ming-pure/front.png",
       "remoteImage": "assets/costume/C120-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-011",
         "kind": "costume",
@@ -3761,7 +3762,7 @@
       "remoteThumb": "assets/costume/C121-ming-pure/front.png",
       "remoteImage": "assets/costume/C121-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-011",
         "kind": "costume",
@@ -3794,7 +3795,7 @@
       "remoteThumb": "assets/costume/C122-ming-pure/front.png",
       "remoteImage": "assets/costume/C122-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-012",
         "kind": "costume",
@@ -3827,7 +3828,7 @@
       "remoteThumb": "assets/costume/C123-ming-pure/front.png",
       "remoteImage": "assets/costume/C123-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-013",
         "kind": "costume",
@@ -3860,7 +3861,7 @@
       "remoteThumb": "assets/costume/C124-ming-pure/front.png",
       "remoteImage": "assets/costume/C124-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-014",
         "kind": "costume",
@@ -3893,7 +3894,7 @@
       "remoteThumb": "assets/costume/C125-ming-pure/front.png",
       "remoteImage": "assets/costume/C125-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-015",
         "kind": "costume",
@@ -3926,7 +3927,7 @@
       "remoteThumb": "assets/costume/C126-ming-pure/front.png",
       "remoteImage": "assets/costume/C126-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-016",
         "kind": "costume",
@@ -3959,7 +3960,7 @@
       "remoteThumb": "assets/costume/C127-ming-pure/front.png",
       "remoteImage": "assets/costume/C127-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-017",
         "kind": "costume",
@@ -3991,7 +3992,7 @@
       "remoteThumb": "assets/costume/C128-yuan-pure/front.png",
       "remoteImage": "assets/costume/C128-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-001",
         "kind": "costume",
@@ -4021,7 +4022,7 @@
       "remoteThumb": "assets/costume/C129-yuan-pure/front.png",
       "remoteImage": "assets/costume/C129-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-002",
         "kind": "costume",
@@ -4052,7 +4053,7 @@
       "remoteThumb": "assets/costume/C130-yuan-pure/front.png",
       "remoteImage": "assets/costume/C130-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-003",
         "kind": "costume",
@@ -4083,7 +4084,7 @@
       "remoteThumb": "assets/costume/C131-yuan-pure/front.png",
       "remoteImage": "assets/costume/C131-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-004",
         "kind": "costume",
@@ -4114,7 +4115,7 @@
       "remoteThumb": "assets/costume/C132-yuan-pure/front.png",
       "remoteImage": "assets/costume/C132-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-005",
         "kind": "costume",
@@ -4144,7 +4145,7 @@
       "remoteThumb": "assets/costume/C133-yuan-pure/front.png",
       "remoteImage": "assets/costume/C133-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-006",
         "kind": "costume",
@@ -4177,7 +4178,7 @@
       "remoteThumb": "assets/costume/C134-yuan-pure/front.png",
       "remoteImage": "assets/costume/C134-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-007",
         "kind": "costume",
@@ -4208,7 +4209,7 @@
       "remoteThumb": "assets/costume/C135-yuan-pure/front.png",
       "remoteImage": "assets/costume/C135-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-008",
         "kind": "costume",
@@ -4240,7 +4241,7 @@
       "remoteThumb": "assets/costume/C136-yuan-pure/front.png",
       "remoteImage": "assets/costume/C136-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-009",
         "kind": "costume",
@@ -4272,7 +4273,7 @@
       "remoteThumb": "assets/costume/C137-yuan-pure/front.png",
       "remoteImage": "assets/costume/C137-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-010",
         "kind": "costume",
@@ -4306,7 +4307,7 @@
       "remoteThumb": "assets/costume/C138-yuan-pure/front.png",
       "remoteImage": "assets/costume/C138-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-011",
         "kind": "costume",
@@ -4340,7 +4341,7 @@
       "remoteThumb": "assets/costume/C139-yuan-pure/front.png",
       "remoteImage": "assets/costume/C139-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-012",
         "kind": "costume",
@@ -4373,7 +4374,7 @@
       "remoteThumb": "assets/costume/C140-yuan-pure/front.png",
       "remoteImage": "assets/costume/C140-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-013",
         "kind": "costume",
@@ -4406,7 +4407,7 @@
       "remoteThumb": "assets/costume/C141-yuan-pure/front.png",
       "remoteImage": "assets/costume/C141-yuan-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-014",
         "kind": "costume",
@@ -4437,7 +4438,7 @@
       "remoteThumb": "assets/costume/C142-han-pure/front.png",
       "remoteImage": "assets/costume/C142-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-009",
         "kind": "costume",
@@ -4468,7 +4469,7 @@
       "remoteThumb": "assets/costume/C143-han-pure/front.png",
       "remoteImage": "assets/costume/C143-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-010",
         "kind": "costume",
@@ -4500,7 +4501,7 @@
       "remoteThumb": "assets/costume/C144-han-pure/front.png",
       "remoteImage": "assets/costume/C144-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-011",
         "kind": "costume",
@@ -4531,7 +4532,7 @@
       "remoteThumb": "assets/costume/C145-han-pure/front.png",
       "remoteImage": "assets/costume/C145-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-012",
         "kind": "costume",
@@ -4563,7 +4564,7 @@
       "remoteThumb": "assets/costume/C146-han-pure/front.png",
       "remoteImage": "assets/costume/C146-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-013",
         "kind": "costume",
@@ -4595,7 +4596,7 @@
       "remoteThumb": "assets/costume/C147-han-pure/front.png",
       "remoteImage": "assets/costume/C147-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-014",
         "kind": "costume",
@@ -4626,7 +4627,7 @@
       "remoteThumb": "assets/costume/C148-han-pure/front.png",
       "remoteImage": "assets/costume/C148-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-015",
         "kind": "costume",
@@ -4656,7 +4657,7 @@
       "remoteThumb": "assets/costume/C149-han-pure/front.png",
       "remoteImage": "assets/costume/C149-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-016",
         "kind": "costume",
@@ -4686,7 +4687,7 @@
       "remoteThumb": "assets/costume/C150-han-pure/front.png",
       "remoteImage": "assets/costume/C150-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-017",
         "kind": "costume",
@@ -4716,7 +4717,7 @@
       "remoteThumb": "assets/costume/C151-han-pure/front.png",
       "remoteImage": "assets/costume/C151-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-012",
         "kind": "costume",
@@ -4746,7 +4747,7 @@
       "remoteThumb": "assets/costume/C152-han-pure/front.png",
       "remoteImage": "assets/costume/C152-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-018",
         "kind": "costume",
@@ -4776,7 +4777,7 @@
       "remoteThumb": "assets/costume/C153-han-pure/front.png",
       "remoteImage": "assets/costume/C153-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-019",
         "kind": "costume",
@@ -4806,7 +4807,7 @@
       "remoteThumb": "assets/costume/C154-han-pure/front.png",
       "remoteImage": "assets/costume/C154-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-020",
         "kind": "costume",
@@ -4836,7 +4837,7 @@
       "remoteThumb": "assets/costume/C155-han-pure/front.png",
       "remoteImage": "assets/costume/C155-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-021",
         "kind": "costume",
@@ -4867,7 +4868,7 @@
       "remoteThumb": "assets/costume/C156-han-pure/front.png",
       "remoteImage": "assets/costume/C156-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-022",
         "kind": "costume",
@@ -4898,7 +4899,7 @@
       "remoteThumb": "assets/costume/C157-han-pure/front.png",
       "remoteImage": "assets/costume/C157-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-023",
         "kind": "costume",
@@ -4929,7 +4930,7 @@
       "remoteThumb": "assets/costume/C158-han-pure/front.png",
       "remoteImage": "assets/costume/C158-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-024",
         "kind": "costume",
@@ -4960,7 +4961,7 @@
       "remoteThumb": "assets/costume/C159-han-pure/front.png",
       "remoteImage": "assets/costume/C159-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-025",
         "kind": "costume",
@@ -4990,7 +4991,7 @@
       "remoteThumb": "assets/costume/C160-han-pure/front.png",
       "remoteImage": "assets/costume/C160-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-026",
         "kind": "costume",
@@ -5023,7 +5024,7 @@
       "remoteThumb": "assets/costume/C161-han-pure/front.png",
       "remoteImage": "assets/costume/C161-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-027",
         "kind": "costume",
@@ -5053,7 +5054,7 @@
       "remoteThumb": "assets/costume/C162-season-pure/front.png",
       "remoteImage": "assets/costume/C162-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-013",
         "kind": "costume",
@@ -5083,7 +5084,7 @@
       "remoteThumb": "assets/costume/C163-season-pure/front.png",
       "remoteImage": "assets/costume/C163-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-017",
         "kind": "costume",
@@ -5113,7 +5114,7 @@
       "remoteThumb": "assets/costume/C164-season-pure/front.png",
       "remoteImage": "assets/costume/C164-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-018",
         "kind": "costume",
@@ -5143,7 +5144,7 @@
       "remoteThumb": "assets/costume/C165-season-pure/front.png",
       "remoteImage": "assets/costume/C165-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-019",
         "kind": "costume",
@@ -5173,7 +5174,7 @@
       "remoteThumb": "assets/costume/C166-season-pure/front.png",
       "remoteImage": "assets/costume/C166-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-020",
         "kind": "costume",
@@ -5203,7 +5204,7 @@
       "remoteThumb": "assets/costume/C167-season-pure/front.png",
       "remoteImage": "assets/costume/C167-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-021",
         "kind": "costume",
@@ -5233,7 +5234,7 @@
       "remoteThumb": "assets/costume/C168-season-pure/front.png",
       "remoteImage": "assets/costume/C168-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-022",
         "kind": "costume",
@@ -5263,7 +5264,7 @@
       "remoteThumb": "assets/costume/C169-season-pure/front.png",
       "remoteImage": "assets/costume/C169-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-023",
         "kind": "costume",
@@ -5294,7 +5295,7 @@
       "remoteThumb": "assets/costume/C170-season-pure/front.png",
       "remoteImage": "assets/costume/C170-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-024",
         "kind": "costume",
@@ -5324,7 +5325,7 @@
       "remoteThumb": "assets/costume/C171-season-pure/front.png",
       "remoteImage": "assets/costume/C171-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-018",
         "kind": "costume",
@@ -5355,7 +5356,7 @@
       "remoteThumb": "assets/costume/C172-season-pure/front.png",
       "remoteImage": "assets/costume/C172-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-019",
         "kind": "costume",
@@ -5386,7 +5387,7 @@
       "remoteThumb": "assets/costume/C173-season-pure/front.png",
       "remoteImage": "assets/costume/C173-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-020",
         "kind": "costume",
@@ -5416,7 +5417,7 @@
       "remoteThumb": "assets/costume/C174-season-pure/front.png",
       "remoteImage": "assets/costume/C174-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-015",
         "kind": "costume",
@@ -5446,7 +5447,7 @@
       "remoteThumb": "assets/costume/C175-season-pure/front.png",
       "remoteImage": "assets/costume/C175-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-016",
         "kind": "costume",
@@ -5476,7 +5477,7 @@
       "remoteThumb": "assets/costume/C176-season-pure/front.png",
       "remoteImage": "assets/costume/C176-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-017",
         "kind": "costume",
@@ -5506,7 +5507,7 @@
       "remoteThumb": "assets/costume/C177-season-pure/front.png",
       "remoteImage": "assets/costume/C177-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-018",
         "kind": "costume",
@@ -5538,7 +5539,7 @@
       "remoteThumb": "assets/costume/C178-badge-revised/front.png",
       "remoteImage": "assets/costume/C178-badge-revised/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-021",
         "kind": "costume",
@@ -5568,7 +5569,7 @@
       "remoteThumb": "assets/costume/C179-badge-revised/front.png",
       "remoteImage": "assets/costume/C179-badge-revised/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-022",
         "kind": "costume",
@@ -5599,7 +5600,7 @@
       "remoteThumb": "assets/costume/C180-season-pure/front.png",
       "remoteImage": "assets/costume/C180-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-001",
         "kind": "costume",
@@ -5630,7 +5631,7 @@
       "remoteThumb": "assets/costume/C181-season-pure/front.png",
       "remoteImage": "assets/costume/C181-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-002",
         "kind": "costume",
@@ -5661,7 +5662,7 @@
       "remoteThumb": "assets/costume/C182-season-pure/front.png",
       "remoteImage": "assets/costume/C182-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-003",
         "kind": "costume",
@@ -5692,7 +5693,7 @@
       "remoteThumb": "assets/costume/C183-season-pure/front.png",
       "remoteImage": "assets/costume/C183-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-004",
         "kind": "costume",
@@ -5723,7 +5724,7 @@
       "remoteThumb": "assets/costume/C184-season-pure/front.png",
       "remoteImage": "assets/costume/C184-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-005",
         "kind": "costume",
@@ -5754,7 +5755,7 @@
       "remoteThumb": "assets/costume/C185-season-pure/front.png",
       "remoteImage": "assets/costume/C185-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-006",
         "kind": "costume",
@@ -5785,7 +5786,7 @@
       "remoteThumb": "assets/costume/C186-season-pure/front.png",
       "remoteImage": "assets/costume/C186-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-007",
         "kind": "costume",
@@ -5815,7 +5816,7 @@
       "remoteThumb": "assets/costume/C187-season-pure/front.png",
       "remoteImage": "assets/costume/C187-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-008",
         "kind": "costume",
@@ -5845,7 +5846,7 @@
       "remoteThumb": "assets/costume/C188-season-pure/front.png",
       "remoteImage": "assets/costume/C188-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-009",
         "kind": "costume",
@@ -5877,7 +5878,7 @@
       "remoteThumb": "assets/costume/C189-season-pure/front.png",
       "remoteImage": "assets/costume/C189-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-010",
         "kind": "costume",
@@ -5907,7 +5908,7 @@
       "remoteThumb": "assets/costume/C190-season-pure/front.png",
       "remoteImage": "assets/costume/C190-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-011",
         "kind": "costume",
@@ -5938,7 +5939,7 @@
       "remoteThumb": "assets/costume/C191-season-pure/front.png",
       "remoteImage": "assets/costume/C191-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-012",
         "kind": "costume",
@@ -5968,7 +5969,7 @@
       "remoteThumb": "assets/costume/C192-season-pure/front.png",
       "remoteImage": "assets/costume/C192-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-013",
         "kind": "costume",
@@ -5998,7 +5999,7 @@
       "remoteThumb": "assets/costume/C193-season-pure/front.png",
       "remoteImage": "assets/costume/C193-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-014",
         "kind": "costume",
@@ -6029,7 +6030,7 @@
       "remoteThumb": "assets/costume/C194-season-pure/front.png",
       "remoteImage": "assets/costume/C194-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-015",
         "kind": "costume",
@@ -6059,7 +6060,7 @@
       "remoteThumb": "assets/costume/C195-season-pure/front.png",
       "remoteImage": "assets/costume/C195-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-016",
         "kind": "costume",
@@ -6089,7 +6090,7 @@
       "remoteThumb": "assets/costume/C196-season-pure/front.png",
       "remoteImage": "assets/costume/C196-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-017",
         "kind": "costume",
@@ -6120,7 +6121,7 @@
       "remoteThumb": "assets/costume/C197-season-pure/front.png",
       "remoteImage": "assets/costume/C197-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-018",
         "kind": "costume",
@@ -6150,7 +6151,7 @@
       "remoteThumb": "assets/costume/C198-season-pure/front.png",
       "remoteImage": "assets/costume/C198-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-019",
         "kind": "costume",
@@ -6180,7 +6181,7 @@
       "remoteThumb": "assets/costume/C199-season-pure/front.png",
       "remoteImage": "assets/costume/C199-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-020",
         "kind": "costume",
@@ -6211,7 +6212,7 @@
       "remoteThumb": "assets/costume/C200-season-pure/front.png",
       "remoteImage": "assets/costume/C200-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-021",
         "kind": "costume",
@@ -6242,7 +6243,7 @@
       "remoteThumb": "assets/costume/C201-season-pure/front.png",
       "remoteImage": "assets/costume/C201-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-022",
         "kind": "costume",
@@ -6273,7 +6274,7 @@
       "remoteThumb": "assets/costume/C202-season-pure/front.png",
       "remoteImage": "assets/costume/C202-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-023",
         "kind": "costume",
@@ -6304,7 +6305,7 @@
       "remoteThumb": "assets/costume/C203-season-pure/front.png",
       "remoteImage": "assets/costume/C203-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-024",
         "kind": "costume",
@@ -6335,7 +6336,7 @@
       "remoteThumb": "assets/costume/C204-season-pure/front.png",
       "remoteImage": "assets/costume/C204-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-025",
         "kind": "costume",
@@ -6366,7 +6367,7 @@
       "remoteThumb": "assets/costume/C205-season-pure/front.png",
       "remoteImage": "assets/costume/C205-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-026",
         "kind": "costume",
@@ -6398,7 +6399,7 @@
       "remoteThumb": "assets/costume/C206-season-pure/front.png",
       "remoteImage": "assets/costume/C206-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-027",
         "kind": "costume",
@@ -6428,7 +6429,7 @@
       "remoteThumb": "assets/costume/C207-season-pure/front.png",
       "remoteImage": "assets/costume/C207-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-028",
         "kind": "costume",
@@ -6460,7 +6461,7 @@
       "remoteThumb": "assets/costume/C208-season-pure/front.png",
       "remoteImage": "assets/costume/C208-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-029",
         "kind": "costume",
@@ -6491,7 +6492,7 @@
       "remoteThumb": "assets/costume/C209-season-pure/front.png",
       "remoteImage": "assets/costume/C209-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-030",
         "kind": "costume",
@@ -6522,7 +6523,7 @@
       "remoteThumb": "assets/costume/C210-season-pure/front.png",
       "remoteImage": "assets/costume/C210-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-031",
         "kind": "costume",
@@ -6554,7 +6555,7 @@
       "remoteThumb": "assets/costume/C211-season-pure/front.png",
       "remoteImage": "assets/costume/C211-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-032",
         "kind": "costume",
@@ -6585,7 +6586,7 @@
       "remoteThumb": "assets/costume/C212-season-pure/front.png",
       "remoteImage": "assets/costume/C212-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-033",
         "kind": "costume",
@@ -6616,7 +6617,7 @@
       "remoteThumb": "assets/costume/C213-season-pure/front.png",
       "remoteImage": "assets/costume/C213-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-034",
         "kind": "costume",
@@ -6645,7 +6646,7 @@
       "remoteThumb": "assets/costume/C214/front.png",
       "remoteImage": "assets/costume/C214/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-014",
         "kind": "costume",
@@ -6674,7 +6675,7 @@
       "remoteThumb": "assets/costume/C215/front.png",
       "remoteImage": "assets/costume/C215/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-015",
         "kind": "costume",
@@ -6703,7 +6704,7 @@
       "remoteThumb": "assets/costume/C216/front.png",
       "remoteImage": "assets/costume/C216/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-016",
         "kind": "costume",
@@ -6732,7 +6733,7 @@
       "remoteThumb": "assets/costume/C217/front.png",
       "remoteImage": "assets/costume/C217/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-017",
         "kind": "costume",
@@ -6761,7 +6762,7 @@
       "remoteThumb": "assets/costume/C218/front.png",
       "remoteImage": "assets/costume/C218/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-018",
         "kind": "costume",
@@ -6790,7 +6791,7 @@
       "remoteThumb": "assets/costume/C219/front.png",
       "remoteImage": "assets/costume/C219/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-019",
         "kind": "costume",
@@ -6819,7 +6820,7 @@
       "remoteThumb": "assets/costume/C220/front.png",
       "remoteImage": "assets/costume/C220/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-035",
         "kind": "costume",
@@ -6848,7 +6849,7 @@
       "remoteThumb": "assets/costume/C221/front.png",
       "remoteImage": "assets/costume/C221/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-036",
         "kind": "costume",
@@ -6877,7 +6878,7 @@
       "remoteThumb": "assets/costume/C222/front.png",
       "remoteImage": "assets/costume/C222/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-001",
         "kind": "costume",
@@ -6906,7 +6907,7 @@
       "remoteThumb": "assets/costume/C223/front.png",
       "remoteImage": "assets/costume/C223/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-002",
         "kind": "costume",
@@ -6935,7 +6936,7 @@
       "remoteThumb": "assets/costume/C224/front.png",
       "remoteImage": "assets/costume/C224/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-003",
         "kind": "costume",
@@ -6964,7 +6965,7 @@
       "remoteThumb": "assets/costume/C225/front.png",
       "remoteImage": "assets/costume/C225/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-004",
         "kind": "costume",
@@ -6993,7 +6994,7 @@
       "remoteThumb": "assets/costume/C226/front.png",
       "remoteImage": "assets/costume/C226/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-005",
         "kind": "costume",
@@ -7022,7 +7023,7 @@
       "remoteThumb": "assets/costume/C227/front.png",
       "remoteImage": "assets/costume/C227/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-006",
         "kind": "costume",
@@ -7051,7 +7052,7 @@
       "remoteThumb": "assets/costume/C228/front.png",
       "remoteImage": "assets/costume/C228/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-007",
         "kind": "costume",
@@ -7081,7 +7082,7 @@
       "remoteThumb": "assets/costume/C229/front.png",
       "remoteImage": "assets/costume/C229/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-008",
         "kind": "costume",
@@ -7110,7 +7111,7 @@
       "remoteThumb": "assets/costume/C230/front.png",
       "remoteImage": "assets/costume/C230/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-009",
         "kind": "costume",
@@ -7139,7 +7140,7 @@
       "remoteThumb": "assets/costume/C231/front.png",
       "remoteImage": "assets/costume/C231/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-010",
         "kind": "costume",
@@ -7168,7 +7169,7 @@
       "remoteThumb": "assets/costume/C232/front.png",
       "remoteImage": "assets/costume/C232/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-011",
         "kind": "costume",
@@ -7197,7 +7198,7 @@
       "remoteThumb": "assets/costume/C233/front.png",
       "remoteImage": "assets/costume/C233/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-012",
         "kind": "costume",
@@ -7226,7 +7227,7 @@
       "remoteThumb": "assets/costume/C234/front.png",
       "remoteImage": "assets/costume/C234/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-013",
         "kind": "costume",
@@ -7255,7 +7256,7 @@
       "remoteThumb": "assets/costume/C235/front.png",
       "remoteImage": "assets/costume/C235/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-014",
         "kind": "costume",
@@ -7284,7 +7285,7 @@
       "remoteThumb": "assets/costume/C236/front.png",
       "remoteImage": "assets/costume/C236/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-015",
         "kind": "costume",
@@ -7313,7 +7314,7 @@
       "remoteThumb": "assets/costume/C237/front.png",
       "remoteImage": "assets/costume/C237/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-016",
         "kind": "costume",
@@ -7343,7 +7344,7 @@
       "remoteThumb": "assets/costume/C238/front.png",
       "remoteImage": "assets/costume/C238/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-001",
         "kind": "costume",
@@ -7372,7 +7373,7 @@
       "remoteThumb": "assets/costume/C239/front.png",
       "remoteImage": "assets/costume/C239/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-002",
         "kind": "costume",
@@ -7401,7 +7402,7 @@
       "remoteThumb": "assets/costume/C240/front.png",
       "remoteImage": "assets/costume/C240/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-003",
         "kind": "costume",
@@ -7429,7 +7430,7 @@
       "remoteThumb": "assets/costume/C241/front.png",
       "remoteImage": "assets/costume/C241/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-004",
         "kind": "costume",
@@ -7457,7 +7458,7 @@
       "remoteThumb": "assets/costume/C242/front.png",
       "remoteImage": "assets/costume/C242/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-005",
         "kind": "costume",
@@ -7487,7 +7488,7 @@
       "remoteThumb": "assets/costume/C243/front.png",
       "remoteImage": "assets/costume/C243/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-006",
         "kind": "costume",
@@ -7517,7 +7518,7 @@
       "remoteThumb": "assets/costume/C244/front.png",
       "remoteImage": "assets/costume/C244/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-007",
         "kind": "costume",
@@ -7548,7 +7549,7 @@
       "remoteThumb": "assets/costume/C245/front.png",
       "remoteImage": "assets/costume/C245/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-008",
         "kind": "costume",
@@ -7578,7 +7579,7 @@
       "remoteThumb": "assets/costume/C246/front.png",
       "remoteImage": "assets/costume/C246/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-009",
         "kind": "costume",
@@ -7607,7 +7608,7 @@
       "remoteThumb": "assets/costume/C247/front.png",
       "remoteImage": "assets/costume/C247/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-010",
         "kind": "costume",
@@ -7637,7 +7638,7 @@
       "remoteThumb": "assets/costume/C248/front.png",
       "remoteImage": "assets/costume/C248/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-011",
         "kind": "costume",
@@ -7666,7 +7667,7 @@
       "remoteThumb": "assets/costume/C249/front.png",
       "remoteImage": "assets/costume/C249/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-012",
         "kind": "costume",
@@ -7696,7 +7697,7 @@
       "remoteThumb": "assets/costume/C250/front.png",
       "remoteImage": "assets/costume/C250/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-013",
         "kind": "costume",
@@ -7726,7 +7727,7 @@
       "remoteThumb": "assets/costume/C251/front.png",
       "remoteImage": "assets/costume/C251/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-PRC-014",
         "kind": "costume",
@@ -7755,7 +7756,7 @@
       "remoteThumb": "assets/costume/C252/front.png",
       "remoteImage": "assets/costume/C252/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-017",
         "kind": "costume",
@@ -7784,7 +7785,7 @@
       "remoteThumb": "assets/costume/C253/front.png",
       "remoteImage": "assets/costume/C253/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-020",
         "kind": "costume",
@@ -7813,7 +7814,7 @@
       "remoteThumb": "assets/costume/C254/front.png",
       "remoteImage": "assets/costume/C254/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-023",
         "kind": "costume",
@@ -7842,7 +7843,7 @@
       "remoteThumb": "assets/costume/C256/front.png",
       "remoteImage": "assets/costume/C256/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-025",
         "kind": "costume",
@@ -7871,7 +7872,7 @@
       "remoteThumb": "assets/costume/C257/front.png",
       "remoteImage": "assets/costume/C257/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-SONG-026",
         "kind": "costume",
@@ -7900,7 +7901,7 @@
       "remoteThumb": "assets/costume/C258/front.png",
       "remoteImage": "assets/costume/C258/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-076",
         "kind": "costume",
@@ -7929,7 +7930,7 @@
       "remoteThumb": "assets/costume/C259/front.png",
       "remoteImage": "assets/costume/C259/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-ROC-018",
         "kind": "costume",
@@ -7958,7 +7959,7 @@
       "remoteThumb": "assets/costume/C260/front.png",
       "remoteImage": "assets/costume/C260/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QING-037",
         "kind": "costume",
@@ -7987,7 +7988,7 @@
       "remoteThumb": "assets/costume/C261/front.png",
       "remoteImage": "assets/costume/C261/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-019",
         "kind": "costume",
@@ -8016,7 +8017,7 @@
       "remoteThumb": "assets/costume/C262/front.png",
       "remoteImage": "assets/costume/C262/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-021",
         "kind": "costume",
@@ -8045,7 +8046,7 @@
       "remoteThumb": "assets/costume/C263/front.png",
       "remoteImage": "assets/costume/C263/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-024",
         "kind": "costume",
@@ -8074,7 +8075,7 @@
       "remoteThumb": "assets/costume/C264/front.png",
       "remoteImage": "assets/costume/C264/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-020",
         "kind": "costume",
@@ -8103,7 +8104,7 @@
       "remoteThumb": "assets/costume/C265/front.png",
       "remoteImage": "assets/costume/C265/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-077",
         "kind": "costume",
@@ -8132,7 +8133,7 @@
       "remoteThumb": "assets/costume/C272/front.png",
       "remoteImage": "assets/costume/C272/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-078",
         "kind": "costume",
@@ -8161,7 +8162,7 @@
       "remoteThumb": "assets/costume/C273/front.png",
       "remoteImage": "assets/costume/C273/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-079",
         "kind": "costume",
@@ -8190,7 +8191,7 @@
       "remoteThumb": "assets/costume/C274/front.png",
       "remoteImage": "assets/costume/C274/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-080",
         "kind": "costume",
@@ -8219,7 +8220,7 @@
       "remoteThumb": "assets/costume/C275/front.png",
       "remoteImage": "assets/costume/C275/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-081",
         "kind": "costume",
@@ -8248,7 +8249,7 @@
       "remoteThumb": "assets/inner/I001/front.png",
       "remoteImage": "assets/inner/I001/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-HAN-001",
         "kind": "inner",
@@ -8276,7 +8277,7 @@
       "remoteThumb": "assets/inner/I002-garment-only/front.png",
       "remoteImage": "assets/inner/I002-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-TANG-001",
         "kind": "inner",
@@ -8305,7 +8306,7 @@
       "remoteThumb": "assets/inner/I003-ming-pure/front.png",
       "remoteImage": "assets/inner/I003-ming-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-001",
         "kind": "inner",
@@ -8333,7 +8334,7 @@
       "remoteThumb": "assets/inner/I004-garment-only/front.png",
       "remoteImage": "assets/inner/I004-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-TANG-002",
         "kind": "inner",
@@ -8362,7 +8363,7 @@
       "remoteThumb": "assets/inner/I005/front.png",
       "remoteImage": "assets/inner/I005/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-MING-001",
         "kind": "inner",
@@ -8390,7 +8391,7 @@
       "remoteThumb": "assets/inner/I006-garment-only/front.png",
       "remoteImage": "assets/inner/I006-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-002",
         "kind": "inner",
@@ -8418,7 +8419,7 @@
       "remoteThumb": "assets/inner/I007-garment-only/front.png",
       "remoteImage": "assets/inner/I007-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-003",
         "kind": "inner",
@@ -8446,7 +8447,7 @@
       "remoteThumb": "assets/inner/I009-song-pure/front.png",
       "remoteImage": "assets/inner/I009-song-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-004",
         "kind": "inner",
@@ -8474,7 +8475,7 @@
       "remoteThumb": "assets/inner/I010-garment-only/front.png",
       "remoteImage": "assets/inner/I010-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-TANG-003",
         "kind": "inner",
@@ -8502,7 +8503,7 @@
       "remoteThumb": "assets/inner/I011-garment-only/front.png",
       "remoteImage": "assets/inner/I011-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-TANG-004",
         "kind": "inner",
@@ -8530,7 +8531,7 @@
       "remoteThumb": "assets/inner/I012-garment-only/front.png",
       "remoteImage": "assets/inner/I012-garment-only/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-005",
         "kind": "inner",
@@ -8560,7 +8561,7 @@
       "remoteThumb": "assets/inner/I013-han-pure/front.png",
       "remoteImage": "assets/inner/I013-han-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-HAN-002",
         "kind": "inner",
@@ -8590,7 +8591,7 @@
       "remoteThumb": "assets/inner/I014-season-pure/front.png",
       "remoteImage": "assets/inner/I014-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-006",
         "kind": "inner",
@@ -8620,7 +8621,7 @@
       "remoteThumb": "assets/inner/I015-season-pure/front.png",
       "remoteImage": "assets/inner/I015-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-007",
         "kind": "inner",
@@ -8648,7 +8649,7 @@
       "remoteThumb": "assets/inner/I016-season-pure/front.png",
       "remoteImage": "assets/inner/I016-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-QING-001",
         "kind": "inner",
@@ -8676,7 +8677,7 @@
       "remoteThumb": "assets/inner/I017-season-pure/front.png",
       "remoteImage": "assets/inner/I017-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-QING-002",
         "kind": "inner",
@@ -8705,7 +8706,7 @@
       "remoteThumb": "assets/inner/I018-season-pure/front.png",
       "remoteImage": "assets/inner/I018-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-QING-003",
         "kind": "inner",
@@ -8734,7 +8735,7 @@
       "remoteThumb": "assets/inner/I019-season-pure/front.png",
       "remoteImage": "assets/inner/I019-season-pure/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-QING-004",
         "kind": "inner",
@@ -8763,7 +8764,7 @@
       "remoteThumb": "assets/inner/I020/front.png",
       "remoteImage": "assets/inner/I020/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-008",
         "kind": "inner",
@@ -8792,7 +8793,7 @@
       "remoteThumb": "assets/costume/C276/front.png",
       "remoteImage": "assets/costume/C276/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-001",
         "kind": "costume",
@@ -8821,7 +8822,7 @@
       "remoteThumb": "assets/costume/C277/front.png",
       "remoteImage": "assets/costume/C277/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-002",
         "kind": "costume",
@@ -8850,7 +8851,7 @@
       "remoteThumb": "assets/costume/C278/front.png",
       "remoteImage": "assets/costume/C278/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-003",
         "kind": "costume",
@@ -8879,7 +8880,7 @@
       "remoteThumb": "assets/costume/C279/front.png",
       "remoteImage": "assets/costume/C279/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-004",
         "kind": "costume",
@@ -8907,7 +8908,7 @@
       "remoteThumb": "assets/costume/C280/front.png",
       "remoteImage": "assets/costume/C280/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-005",
         "kind": "costume",
@@ -8936,7 +8937,7 @@
       "remoteThumb": "assets/costume/C281/front.png",
       "remoteImage": "assets/costume/C281/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-006",
         "kind": "costume",
@@ -8965,7 +8966,7 @@
       "remoteThumb": "assets/costume/C282/front.png",
       "remoteImage": "assets/costume/C282/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-007",
         "kind": "costume",
@@ -8994,7 +8995,7 @@
       "remoteThumb": "assets/costume/C283/front.png",
       "remoteImage": "assets/costume/C283/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-008",
         "kind": "costume",
@@ -9023,7 +9024,7 @@
       "remoteThumb": "assets/costume/C284/front.png",
       "remoteImage": "assets/costume/C284/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-009",
         "kind": "costume",
@@ -9052,7 +9053,7 @@
       "remoteThumb": "assets/costume/C285/front.png",
       "remoteImage": "assets/costume/C285/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-010",
         "kind": "costume",
@@ -9081,7 +9082,7 @@
       "remoteThumb": "assets/costume/C286/front.png",
       "remoteImage": "assets/costume/C286/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-QIN-011",
         "kind": "costume",
@@ -9110,7 +9111,7 @@
       "remoteThumb": "assets/costume/C287/front.png",
       "remoteImage": "assets/costume/C287/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-022",
         "kind": "costume",
@@ -9139,7 +9140,7 @@
       "remoteThumb": "assets/costume/C288/front.png",
       "remoteImage": "assets/costume/C288/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-HAN-028",
         "kind": "costume",
@@ -9168,7 +9169,7 @@
       "remoteThumb": "assets/costume/C289/front.png",
       "remoteImage": "assets/costume/C289/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-082",
         "kind": "costume",
@@ -9197,7 +9198,7 @@
       "remoteThumb": "assets/costume/C290/front.png",
       "remoteImage": "assets/costume/C290/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-YUAN-021",
         "kind": "costume",
@@ -9226,7 +9227,7 @@
       "remoteThumb": "assets/costume/C291/front.png",
       "remoteImage": "assets/costume/C291/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-TANG-083",
         "kind": "costume",
@@ -9255,7 +9256,7 @@
       "remoteThumb": "assets/costume/C292/front.png",
       "remoteImage": "assets/costume/C292/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-MING-025",
         "kind": "costume",
@@ -9284,7 +9285,7 @@
       "remoteThumb": "assets/costume/C293/front.png",
       "remoteImage": "assets/costume/C293/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-023",
         "kind": "costume",
@@ -9313,7 +9314,7 @@
       "remoteThumb": "assets/inner/I021/front.png",
       "remoteImage": "assets/inner/I021/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "I-GEN-009",
         "kind": "inner",
@@ -9342,7 +9343,7 @@
       "remoteThumb": "assets/costume/C294/front.png",
       "remoteImage": "assets/costume/C294/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-024",
         "kind": "costume",
@@ -9371,7 +9372,7 @@
       "remoteThumb": "assets/costume/C295/front.png",
       "remoteImage": "assets/costume/C295/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-025",
         "kind": "costume",
@@ -9402,7 +9403,7 @@
       "remoteThumb": "assets/costume/C296/front.png",
       "remoteImage": "assets/costume/C296/front.png",
       "source": "third-party",
-      "author": "ban-ge / hanfu-pose (MIT)",
+      "author": "ban-ge / hanfu-pose (CC-BY-4.0)",
       "meta": {
         "displayCode": "C-GEN-026",
         "kind": "costume",

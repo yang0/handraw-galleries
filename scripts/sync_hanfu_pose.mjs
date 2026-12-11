@@ -19,8 +19,10 @@ const UPSTREAM_REPO = 'https://github.com/ban-ge/hanfu-pose';
 const PINNED_REF = 'ad30a9c8c683511ddc931e592a66d1bb4ccbed05';
 const RAW_BASE = `https://raw.githubusercontent.com/ban-ge/hanfu-pose/${PINNED_REF}/`;
 
-const IMAGE_MIRRORS = {
-  github: RAW_BASE,
+const GITEE_MIRRORS = {
+  poses: 'https://gitee.com/yang02010/hanfu-pose-poses/raw/main/',
+  costumes: 'https://gitee.com/yang02010/hanfu-pose-costumes/raw/main/',
+  heads: 'https://gitee.com/yang02010/hanfu-pose-heads/raw/main/',
 };
 
 function firstNonEmpty(...vals) {
@@ -135,7 +137,7 @@ function buildPoses(doc) {
       remoteImage: primaryImg,
       variants,
       source: 'third-party',
-      author: 'ban-ge / hanfu-pose (MIT)',
+      author: 'ban-ge / hanfu-pose (CC-BY-4.0)',
       meta: {
         displayCode,
         era,
@@ -149,20 +151,23 @@ function buildPoses(doc) {
   return {
     format: 1,
     id: 'hanfu-poses',
-    version: '1.0.0',
+    version: '1.0.1',
     name: '汉服姿态图鉴',
     nameEn: 'Hanfu Poses',
-    description: `形与衣 · ${items.length} 组古风人物姿态 × 5 视角（正面/斜侧/侧面/俯拍/仰拍）与拟拍示例参考（MIT 开源）。`,
+    description: `形与衣 · ${items.length} 组古风人物姿态 × 5 视角（正面/斜侧/侧面/俯拍/仰拍）与拟拍示例参考（CC-BY-4.0）。`,
     icon: '🏮',
     author: 'ban-ge',
-    license: 'MIT',
+    license: 'CC-BY-4.0',
     upstreamUrl: UPSTREAM_REPO,
     promptRole: 'pose',
     supportsRefImage: true,
     localOnly: true,
     multiVariant: true,
-    imageBaseUrl: RAW_BASE,
-    imageMirrors: IMAGE_MIRRORS,
+    imageBaseUrl: GITEE_MIRRORS.poses,
+    imageMirrors: {
+      gitee: GITEE_MIRRORS.poses,
+      github: RAW_BASE,
+    },
     items,
   };
 }
@@ -207,7 +212,7 @@ function buildCostumes(doc) {
       remoteThumb: front,
       remoteImage: front,
       source: 'third-party',
-      author: 'ban-ge / hanfu-pose (MIT)',
+      author: 'ban-ge / hanfu-pose (CC-BY-4.0)',
       meta: {
         displayCode,
         kind: firstNonEmpty(c.kind),
@@ -223,20 +228,23 @@ function buildCostumes(doc) {
   return {
     format: 1,
     id: 'hanfu-costumes',
-    version: '1.0.0',
+    version: '1.0.1',
     name: '汉服衣装图鉴',
     nameEn: 'Hanfu Costumes',
-    description: `形与衣 · ${items.length} 套历代汉服与内搭参考（覆盖秦汉唐宋元明清等朝代），自带详细形制与配色描述（MIT 开源）。`,
+    description: `形与衣 · ${items.length} 套历代汉服与内搭参考（覆盖秦汉唐宋元明清等朝代），自带详细形制与配色描述（CC-BY-4.0）。`,
     icon: '👘',
     author: 'ban-ge',
-    license: 'MIT',
+    license: 'CC-BY-4.0',
     upstreamUrl: UPSTREAM_REPO,
     promptRole: 'costume',
     supportsRefImage: true,
     localOnly: true,
     multiVariant: false,
-    imageBaseUrl: RAW_BASE,
-    imageMirrors: IMAGE_MIRRORS,
+    imageBaseUrl: GITEE_MIRRORS.costumes,
+    imageMirrors: {
+      gitee: GITEE_MIRRORS.costumes,
+      github: RAW_BASE,
+    },
     items,
   };
 }
@@ -284,7 +292,7 @@ function buildHeads(doc) {
       remoteThumb: front,
       remoteImage: front,
       source: 'third-party',
-      author: 'ban-ge / hanfu-pose (MIT)',
+      author: 'ban-ge / hanfu-pose (CC-BY-4.0)',
       meta: {
         displayCode,
         headType: firstNonEmpty(h.head_type),
@@ -299,20 +307,23 @@ function buildHeads(doc) {
   return {
     format: 1,
     id: 'hanfu-heads',
-    version: '1.0.0',
+    version: '1.0.1',
     name: '汉服发饰图鉴',
     nameEn: 'Hanfu Hairstyles & Headwear',
-    description: `形与衣 · ${items.length} 组历代汉服发型与头饰单品参考，支持按朝代检索与造型入图（MIT 开源）。`,
+    description: `形与衣 · ${items.length} 组历代汉服发型与头饰单品参考，支持按朝代检索与造型入图（CC-BY-4.0）。`,
     icon: '🪮',
     author: 'ban-ge',
-    license: 'MIT',
+    license: 'CC-BY-4.0',
     upstreamUrl: UPSTREAM_REPO,
     promptRole: 'face',
     supportsRefImage: true,
     localOnly: true,
     multiVariant: false,
-    imageBaseUrl: RAW_BASE,
-    imageMirrors: IMAGE_MIRRORS,
+    imageBaseUrl: GITEE_MIRRORS.heads,
+    imageMirrors: {
+      gitee: GITEE_MIRRORS.heads,
+      github: RAW_BASE,
+    },
     items,
   };
 }
