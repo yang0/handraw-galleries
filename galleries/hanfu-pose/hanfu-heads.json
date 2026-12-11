@@ -1,0 +1,4985 @@
+{
+  "format": 1,
+  "id": "hanfu-heads",
+  "version": "1.0.0",
+  "name": "汉服发饰图鉴",
+  "nameEn": "Hanfu Hairstyles & Headwear",
+  "description": "形与衣 · 182 组历代汉服发型与头饰单品参考，支持按朝代检索与造型入图（MIT 开源）。",
+  "icon": "🪮",
+  "author": "ban-ge",
+  "license": "MIT",
+  "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
+  "promptRole": "face",
+  "supportsRefImage": true,
+  "localOnly": true,
+  "multiVariant": false,
+  "imageBaseUrl": "https://raw.githubusercontent.com/ban-ge/hanfu-pose/ad30a9c8c683511ddc931e592a66d1bb4ccbed05/",
+  "imageMirrors": {
+    "github": "https://raw.githubusercontent.com/ban-ge/hanfu-pose/ad30a9c8c683511ddc931e592a66d1bb4ccbed05/"
+  },
+  "items": [
+    {
+      "id": "H001",
+      "name": "唐风女式·高盘髻与红簪花（影视参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-001",
+        "H001",
+        "唐",
+        "发型",
+        "女",
+        "青年"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风女式·高盘髻与红簪花（影视参考），无人物发型 · 高盘环髻与红簪花",
+      "remoteThumb": "assets/head/H001-object-only/front.png",
+      "remoteImage": "assets/head/H001-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-001",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "青年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H002",
+      "name": "通用·低双髻与素带",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-001",
+        "H002",
+        "通用",
+        "发型",
+        "女",
+        "少年",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "traits": "通用 · 发型 · 女",
+      "promptZh": "参考古风发型：通用·低双髻与素带，通用共享 · 低双髻与素带",
+      "remoteThumb": "assets/head/H002-ming-pure/front.png",
+      "remoteImage": "assets/head/H002-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-001",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "女",
+        "age": "少年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H003",
+      "name": "通用·折角文士软巾帽",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-001",
+        "H003",
+        "通用",
+        "头饰",
+        "男",
+        "宋",
+        "元",
+        "明"
+      ],
+      "traits": "通用 · 头饰 · 男",
+      "promptZh": "参考古风头饰：通用·折角文士软巾帽，通用共享 · 折角文士软巾帽",
+      "remoteThumb": "assets/head/H003-ming-pure/front.png",
+      "remoteImage": "assets/head/H003-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-001",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H004",
+      "name": "明风男式·方巾帽",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-001",
+        "H004",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风男式·方巾帽，无人物头饰 · 方巾帽",
+      "remoteThumb": "assets/head/H004-ming-pure/front.png",
+      "remoteImage": "assets/head/H004-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-001",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H005",
+      "name": "唐风·高折软幞头（影视参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-001",
+        "H005",
+        "唐",
+        "头饰",
+        "男"
+      ],
+      "traits": "唐 · 头饰 · 男",
+      "promptZh": "参考古风头饰：唐风·高折软幞头（影视参考），独立头饰 · 高折软幞头",
+      "remoteThumb": "assets/head/H005-object-only/front.png",
+      "remoteImage": "assets/head/H005-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-001",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H006",
+      "name": "唐风男式·军旅护颈盔（纯头饰）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-002",
+        "H006",
+        "唐",
+        "头饰",
+        "男"
+      ],
+      "traits": "唐 · 头饰 · 男",
+      "promptZh": "参考古风头饰：唐风男式·军旅护颈盔（纯头饰），纯素材 · 分片金属盔与后颈防护片 · 将领／士兵／护卫",
+      "remoteThumb": "assets/head/H006-object-only/front.png",
+      "remoteImage": "assets/head/H006-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-002",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H007",
+      "name": "唐风通用·道教莲瓣束髻冠（纯头饰）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-003",
+        "H007",
+        "唐",
+        "头饰"
+      ],
+      "traits": "唐 · 头饰",
+      "promptZh": "参考古风头饰：唐风通用·道教莲瓣束髻冠（纯头饰），纯素材 · 木质莲瓣冠与横簪 · 道士／道姑",
+      "remoteThumb": "assets/head/H007-object-only/front.png",
+      "remoteImage": "assets/head/H007-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-003",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "通用",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H008",
+      "name": "唐风女式·侧挑高髻与花梳（影视参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-002",
+        "H008",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风女式·侧挑高髻与花梳（影视参考），无人物发型 · 侧挑高髻与花梳",
+      "remoteThumb": "assets/head/H008-object-only/front.png",
+      "remoteImage": "assets/head/H008-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-002",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H009",
+      "name": "唐风男式·帝王衮冕（纯头饰·创作参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-004",
+        "H009",
+        "唐",
+        "头饰",
+        "男"
+      ],
+      "traits": "唐 · 头饰 · 男",
+      "promptZh": "参考古风头饰：唐风男式·帝王衮冕（纯头饰·创作参考），纯素材 · 黑表朱里冕板与前后垂旒 · 皇帝",
+      "remoteThumb": "assets/head/H009-object-only/front.png",
+      "remoteImage": "assets/head/H009-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-004",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H010",
+      "name": "唐风男式·亲王远游冠（纯头饰·创作参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-005",
+        "H010",
+        "唐",
+        "头饰",
+        "男"
+      ],
+      "traits": "唐 · 头饰 · 男",
+      "promptZh": "参考古风头饰：唐风男式·亲王远游冠（纯头饰·创作参考），纯素材 · 黑色三梁冠与介帻基底 · 亲王／已封亲王的皇子 · 王爷",
+      "remoteThumb": "assets/head/H010-object-only/front.png",
+      "remoteImage": "assets/head/H010-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-005",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H011",
+      "name": "唐风男式·三梁进贤冠（纯头饰·创作参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-006",
+        "H011",
+        "唐",
+        "头饰",
+        "男"
+      ],
+      "traits": "唐 · 头饰 · 男",
+      "promptZh": "参考古风头饰：唐风男式·三梁进贤冠（纯头饰·创作参考），纯素材 · 三梁进贤冠与黑介帻 · 高品级文官",
+      "remoteThumb": "assets/head/H011-object-only/front.png",
+      "remoteImage": "assets/head/H011-object-only/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-006",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H012",
+      "name": "唐风皇太子加饰远游冠（无人物·创作参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-007",
+        "H012",
+        "唐",
+        "头饰",
+        "男"
+      ],
+      "traits": "唐 · 头饰 · 男",
+      "promptZh": "参考古风头饰：唐风皇太子加饰远游冠（无人物·创作参考），无人物头饰 · 三梁冠体、金博山与附蝉的组合示意",
+      "remoteThumb": "assets/head/H012-completion/front.png",
+      "remoteImage": "assets/head/H012-completion/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-007",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "男",
+        "age": "",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H013",
+      "name": "唐风宫廷女性花钗礼饰（无人物·创作参考）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-003",
+        "H013",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风宫廷女性花钗礼饰（无人物·创作参考），无人物头饰 · 花钗与成组金饰；等级组合待核",
+      "remoteThumb": "assets/head/H013-completion/front.png",
+      "remoteImage": "assets/head/H013-completion/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-003",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H014",
+      "name": "通用·竹编行旅笠帽",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-002",
+        "H014",
+        "通用",
+        "头饰",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "traits": "通用 · 头饰",
+      "promptZh": "参考古风头饰：通用·竹编行旅笠帽，通用共享 · 竹编行旅笠帽",
+      "remoteThumb": "assets/head/H014-completion/front.png",
+      "remoteImage": "assets/head/H014-completion/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-002",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "通用",
+        "age": "",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H015",
+      "name": "通用·舞乐双环髻与织带（创作参考）",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-002",
+        "H015",
+        "通用",
+        "发型",
+        "女",
+        "唐",
+        "宋"
+      ],
+      "traits": "通用 · 发型 · 女",
+      "promptZh": "参考古风发型：通用·舞乐双环髻与织带（创作参考），无人物头饰 · 双环发髻、短梳与织带",
+      "remoteThumb": "assets/head/H015-completion-v2/front.png",
+      "remoteImage": "assets/head/H015-completion-v2/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-002",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H016",
+      "name": "宋风·展脚幞头（创作参考）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-001",
+        "H016",
+        "宋",
+        "头饰",
+        "男"
+      ],
+      "traits": "宋 · 头饰 · 男",
+      "promptZh": "参考古风头饰：宋风·展脚幞头（创作参考），无人物头饰 · 展脚幞头",
+      "remoteThumb": "assets/head/H016-song-pure/front.png",
+      "remoteImage": "assets/head/H016-song-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-001",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H017",
+      "name": "宋风·通天冠（创作参考）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-002",
+        "H017",
+        "宋",
+        "头饰",
+        "男"
+      ],
+      "traits": "宋 · 头饰 · 男",
+      "promptZh": "参考古风头饰：宋风·通天冠（创作参考），无人物头饰 · 通天冠",
+      "remoteThumb": "assets/head/H017-song-pure/front.png",
+      "remoteImage": "assets/head/H017-song-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-002",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H018",
+      "name": "宋风·梁冠（创作参考）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-003",
+        "H018",
+        "宋",
+        "头饰",
+        "男"
+      ],
+      "traits": "宋 · 头饰 · 男",
+      "promptZh": "参考古风头饰：宋风·梁冠（创作参考），无人物头饰 · 梁冠",
+      "remoteThumb": "assets/head/H018-song-pure/front.png",
+      "remoteImage": "assets/head/H018-song-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-003",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H019",
+      "name": "宋风·军旅护颈盔（创作参考）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-004",
+        "H019",
+        "宋",
+        "头饰",
+        "男"
+      ],
+      "traits": "宋 · 头饰 · 男",
+      "promptZh": "参考古风头饰：宋风·军旅护颈盔（创作参考），无人物头饰 · 军旅护颈盔",
+      "remoteThumb": "assets/head/H019-song-pure/front.png",
+      "remoteImage": "assets/head/H019-song-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-004",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H020",
+      "name": "宋风女式·青蓝金饰宫廷礼冠（影视参考）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-005",
+        "H020",
+        "宋",
+        "头饰",
+        "女"
+      ],
+      "traits": "宋 · 头饰 · 女",
+      "promptZh": "参考古风头饰：宋风女式·青蓝金饰宫廷礼冠（影视参考），独立头饰 · 青蓝金饰高冠与横展侧饰",
+      "remoteThumb": "assets/head/H020-song-pure/front.png",
+      "remoteImage": "assets/head/H020-song-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-005",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H021",
+      "name": "宋风·高盘髻与侧花簪（影视参考）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-001",
+        "H021",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·高盘髻与侧花簪（影视参考），无人物发型 · 高盘髻与侧花簪",
+      "remoteThumb": "assets/head/H021-song-pure/front.png",
+      "remoteImage": "assets/head/H021-song-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-001",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H022",
+      "name": "明风男式·翼善冠",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-002",
+        "H022",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风男式·翼善冠，无人物头饰 · 翼善冠",
+      "remoteThumb": "assets/head/H022-ming-pure/front.png",
+      "remoteImage": "assets/head/H022-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-002",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H023",
+      "name": "明风男式·乌纱帽",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-003",
+        "H023",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风男式·乌纱帽，无人物头饰 · 乌纱帽",
+      "remoteThumb": "assets/head/H023-ming-pure/front.png",
+      "remoteImage": "assets/head/H023-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-003",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H024",
+      "name": "明风男式·梁冠",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-004",
+        "H024",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风男式·梁冠，无人物头饰 · 梁冠",
+      "remoteThumb": "assets/head/H024-ming-pure/front.png",
+      "remoteImage": "assets/head/H024-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-004",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H025",
+      "name": "明风男式·帝王冕冠（创作款）",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-005",
+        "H025",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风男式·帝王冕冠（创作款），无人物头饰 · 帝王冕冠（创作款）",
+      "remoteThumb": "assets/head/H025-ming-pure/front.png",
+      "remoteImage": "assets/head/H025-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-005",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H026",
+      "name": "明风·高筒凤饰礼冠（影视参考）",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-006",
+        "H026",
+        "明",
+        "头饰",
+        "女"
+      ],
+      "traits": "明 · 头饰 · 女",
+      "promptZh": "参考古风头饰：明风·高筒凤饰礼冠（影视参考），独立头饰 · 高筒凤饰礼冠",
+      "remoteThumb": "assets/head/H026-ming-pure/front.png",
+      "remoteImage": "assets/head/H026-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-006",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H027",
+      "name": "明风·高竖编髻与小金饰（影视参考）",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-001",
+        "H027",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·高竖编髻与小金饰（影视参考），无人物发型 · 高竖编髻",
+      "remoteThumb": "assets/head/H027-ming-pure/front.png",
+      "remoteImage": "assets/head/H027-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-001",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H028",
+      "name": "明风男式·护颈军盔",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-007",
+        "H028",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风男式·护颈军盔，无人物头饰 · 护颈军盔",
+      "remoteThumb": "assets/head/H028-ming-pure/front.png",
+      "remoteImage": "assets/head/H028-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-007",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H029",
+      "name": "通用·道教束髻冠",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-003",
+        "H029",
+        "通用",
+        "头饰",
+        "明",
+        "清"
+      ],
+      "traits": "通用 · 头饰",
+      "promptZh": "参考古风头饰：通用·道教束髻冠，无人物头饰 · 道教束髻冠",
+      "remoteThumb": "assets/head/H029-ming-pure/front.png",
+      "remoteImage": "assets/head/H029-ming-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-003",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "通用",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H030",
+      "name": "元风男式·蒙古宫廷檐帽",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-001",
+        "H030",
+        "元",
+        "头饰",
+        "男"
+      ],
+      "traits": "元 · 头饰 · 男",
+      "promptZh": "参考古风头饰：元风男式·蒙古宫廷檐帽，无人物头饰 · 蒙古宫廷檐帽",
+      "remoteThumb": "assets/head/H030-yuan-pure/front.png",
+      "remoteImage": "assets/head/H030-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-001",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H031",
+      "name": "元风女式·罟罟冠（创作款）",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-002",
+        "H031",
+        "元",
+        "头饰",
+        "女"
+      ],
+      "traits": "元 · 头饰 · 女",
+      "promptZh": "参考古风头饰：元风女式·罟罟冠（创作款），无人物头饰 · 罟罟冠（创作款）",
+      "remoteThumb": "assets/head/H031-yuan-pure/front.png",
+      "remoteImage": "assets/head/H031-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-002",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H032",
+      "name": "元风·蒙古日常毡帽",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-003",
+        "H032",
+        "元",
+        "头饰"
+      ],
+      "traits": "元 · 头饰",
+      "promptZh": "参考古风头饰：元风·蒙古日常毡帽，无人物头饰 · 蒙古日常毡帽",
+      "remoteThumb": "assets/head/H032-yuan-pure/front.png",
+      "remoteImage": "assets/head/H032-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-003",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "通用",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H033",
+      "name": "元风·道教束髻冠",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-004",
+        "H033",
+        "元",
+        "头饰"
+      ],
+      "traits": "元 · 头饰",
+      "promptZh": "参考古风头饰：元风·道教束髻冠，无人物头饰 · 道教束髻冠",
+      "remoteThumb": "assets/head/H033-yuan-pure/front.png",
+      "remoteImage": "assets/head/H033-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-004",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "通用",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H034",
+      "name": "元风男式·圆顶护颈军盔",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-005",
+        "H034",
+        "元",
+        "头饰",
+        "男"
+      ],
+      "traits": "元 · 头饰 · 男",
+      "promptZh": "参考古风头饰：元风男式·圆顶护颈军盔，无人物头饰 · 圆顶护颈军盔",
+      "remoteThumb": "assets/head/H034-yuan-pure/front.png",
+      "remoteImage": "assets/head/H034-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-005",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H035",
+      "name": "元风女式·舞乐编髻与绦带",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-001",
+        "H035",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风女式·舞乐编髻与绦带，无人物头饰 · 舞乐编髻与绦带",
+      "remoteThumb": "assets/head/H035-yuan-pure/front.png",
+      "remoteImage": "assets/head/H035-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-001",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H036",
+      "name": "元风男式·展脚幞头（创作款）",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-006",
+        "H036",
+        "元",
+        "头饰",
+        "男"
+      ],
+      "traits": "元 · 头饰 · 男",
+      "promptZh": "参考古风头饰：元风男式·展脚幞头（创作款），无人物头饰 · 展脚幞头（创作款）",
+      "remoteThumb": "assets/head/H036-yuan-pure/front.png",
+      "remoteImage": "assets/head/H036-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-006",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H037",
+      "name": "元风女式·蒙古双辫与银饰（创作款）",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-002",
+        "H037",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风女式·蒙古双辫与银饰（创作款），无人物头饰 · 蒙古双辫与银饰（创作款）",
+      "remoteThumb": "assets/head/H037-yuan-pure/front.png",
+      "remoteImage": "assets/head/H037-yuan-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-002",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H038",
+      "name": "汉风·东汉礼仪冕冠（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-001",
+        "H038",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·东汉礼仪冕冠（创作款），无人物头饰 · 东汉礼仪冕冠（创作款）",
+      "remoteThumb": "assets/head/H038-han-pure/front.png",
+      "remoteImage": "assets/head/H038-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-001",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H039",
+      "name": "汉风·通天冠（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-002",
+        "H039",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·通天冠（创作款），无人物头饰 · 通天冠（创作款）",
+      "remoteThumb": "assets/head/H039-han-pure/front.png",
+      "remoteImage": "assets/head/H039-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-002",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H040",
+      "name": "汉风·远游冠（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-003",
+        "H040",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·远游冠（创作款），无人物头饰 · 远游冠（创作款）",
+      "remoteThumb": "assets/head/H040-han-pure/front.png",
+      "remoteImage": "assets/head/H040-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-003",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H041",
+      "name": "汉风·进贤冠（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-004",
+        "H041",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·进贤冠（创作款），无人物头饰 · 进贤冠（创作款）",
+      "remoteThumb": "assets/head/H041-han-pure/front.png",
+      "remoteImage": "assets/head/H041-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-004",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H042",
+      "name": "汉风·武冠（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-005",
+        "H042",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·武冠（创作款），无人物头饰 · 武冠（创作款）",
+      "remoteThumb": "assets/head/H042-han-pure/front.png",
+      "remoteImage": "assets/head/H042-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-005",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H043",
+      "name": "汉风·札片兜鍪（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-006",
+        "H043",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·札片兜鍪（创作款），无人物头饰 · 札片兜鍪（创作款）",
+      "remoteThumb": "assets/head/H043-han-pure/front.png",
+      "remoteImage": "assets/head/H043-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-006",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H044",
+      "name": "汉风·平上帻（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-007",
+        "H044",
+        "汉",
+        "头饰",
+        "男"
+      ],
+      "traits": "汉 · 头饰 · 男",
+      "promptZh": "参考古风头饰：汉风·平上帻（创作款），无人物头饰 · 平上帻（创作款）",
+      "remoteThumb": "assets/head/H044-han-pure/front.png",
+      "remoteImage": "assets/head/H044-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-007",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H045",
+      "name": "通用·低盘髻与木簪",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-003",
+        "H045",
+        "通用",
+        "发型",
+        "女",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "traits": "通用 · 发型 · 女",
+      "promptZh": "参考古风发型：通用·低盘髻与木簪，通用共享 · 低盘髻与木簪",
+      "remoteThumb": "assets/head/H045-han-pure/front.png",
+      "remoteImage": "assets/head/H045-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-003",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H046",
+      "name": "汉风·高髻与金步摇（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-001",
+        "H046",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·高髻与金步摇（创作款），无人物头饰 · 高髻与金步摇（创作款）",
+      "remoteThumb": "assets/head/H046-han-pure/front.png",
+      "remoteImage": "assets/head/H046-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-001",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H047",
+      "name": "通用·儿童双髻与素带",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-004",
+        "H047",
+        "通用",
+        "发型",
+        "儿童",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "traits": "通用 · 发型",
+      "promptZh": "参考古风发型：通用·儿童双髻与素带，通用共享 · 儿童双髻与素带",
+      "remoteThumb": "assets/head/H047-han-pure/front.png",
+      "remoteImage": "assets/head/H047-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-004",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "通用",
+        "age": "儿童",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H048",
+      "name": "通用·束髻与素笄",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-005",
+        "H048",
+        "通用",
+        "发型",
+        "男",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明"
+      ],
+      "traits": "通用 · 发型 · 男",
+      "promptZh": "参考古风发型：通用·束髻与素笄，通用共享 · 束髻与素笄",
+      "remoteThumb": "assets/head/H048-han-pure/front.png",
+      "remoteImage": "assets/head/H048-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-005",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H049",
+      "name": "通用·劳作包头布巾",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-004",
+        "H049",
+        "通用",
+        "头饰",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "traits": "通用 · 头饰",
+      "promptZh": "参考古风头饰：通用·劳作包头布巾，通用共享 · 劳作包头布巾",
+      "remoteThumb": "assets/head/H049-han-pure/front.png",
+      "remoteImage": "assets/head/H049-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-004",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "通用",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H050",
+      "name": "通用·高盘髻与素簪",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-006",
+        "H050",
+        "通用",
+        "发型",
+        "女",
+        "汉",
+        "唐",
+        "宋",
+        "元",
+        "明",
+        "清"
+      ],
+      "traits": "通用 · 发型 · 女",
+      "promptZh": "参考古风发型：通用·高盘髻与素簪，通用共享 · 高盘髻与素簪",
+      "remoteThumb": "assets/head/H050-han-pure/front.png",
+      "remoteImage": "assets/head/H050-han-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-006",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H051",
+      "name": "清风·皇帝夏朝冠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-001",
+        "H051",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·皇帝夏朝冠，无人物头饰 · 皇帝夏朝冠",
+      "remoteThumb": "assets/head/H051-season-pure/front.png",
+      "remoteImage": "assets/head/H051-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-001",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H052",
+      "name": "清风·皇帝冬朝冠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-002",
+        "H052",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·皇帝冬朝冠，无人物头饰 · 皇帝冬朝冠",
+      "remoteThumb": "assets/head/H052-season-pure/front.png",
+      "remoteImage": "assets/head/H052-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-002",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H053",
+      "name": "清风·官员夏凉帽（影视参考）",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-003",
+        "H053",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·官员夏凉帽（影视参考），独立头饰 · 官员夏凉帽",
+      "remoteThumb": "assets/head/H053-season-pure/front.png",
+      "remoteImage": "assets/head/H053-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-003",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H054",
+      "name": "清风·臣属冬吉服冠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-004",
+        "H054",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·臣属冬吉服冠，无人物头饰 · 臣属冬吉服冠",
+      "remoteThumb": "assets/head/H054-season-pure/front.png",
+      "remoteImage": "assets/head/H054-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-004",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H055",
+      "name": "清风·皇后夏朝冠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-005",
+        "H055",
+        "清",
+        "头饰",
+        "女"
+      ],
+      "traits": "清 · 头饰 · 女",
+      "promptZh": "参考古风头饰：清风·皇后夏朝冠，无人物头饰 · 皇后夏朝冠",
+      "remoteThumb": "assets/head/H055-season-pure/front.png",
+      "remoteImage": "assets/head/H055-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-005",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H056",
+      "name": "清风·皇后冬朝冠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-006",
+        "H056",
+        "清",
+        "头饰",
+        "女"
+      ],
+      "traits": "清 · 头饰 · 女",
+      "promptZh": "参考古风头饰：清风·皇后冬朝冠，无人物头饰 · 皇后冬朝冠",
+      "remoteThumb": "assets/head/H056-season-pure/front.png",
+      "remoteImage": "assets/head/H056-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-006",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H057",
+      "name": "清风·两把头与扁方",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-001",
+        "H057",
+        "清",
+        "发型",
+        "女",
+        "晚清"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·两把头与扁方，无人物头饰 · 两把头与扁方",
+      "remoteThumb": "assets/head/H057-season-pure/front.png",
+      "remoteImage": "assets/head/H057-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-001",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H058",
+      "name": "清风·后垂辫发",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-002",
+        "H058",
+        "清",
+        "发型",
+        "男",
+        "晚清"
+      ],
+      "traits": "清 · 发型 · 男",
+      "promptZh": "参考古风发型：清风·后垂辫发，无人物头饰 · 后垂辫发",
+      "remoteThumb": "assets/head/H058-season-pure/front.png",
+      "remoteImage": "assets/head/H058-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-002",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H059",
+      "name": "清风·六合瓜皮帽",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-007",
+        "H059",
+        "清",
+        "头饰"
+      ],
+      "traits": "清 · 头饰",
+      "promptZh": "参考古风头饰：清风·六合瓜皮帽，无人物头饰 · 六合瓜皮帽",
+      "remoteThumb": "assets/head/H059-season-pure/front.png",
+      "remoteImage": "assets/head/H059-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-007",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "通用",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H060",
+      "name": "清风·护颈军盔",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-008",
+        "H060",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·护颈军盔，无人物头饰 · 护颈军盔",
+      "remoteThumb": "assets/head/H060-season-pure/front.png",
+      "remoteImage": "assets/head/H060-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-008",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H061",
+      "name": "清风·旗人女式钿子",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-009",
+        "H061",
+        "清",
+        "头饰",
+        "女"
+      ],
+      "traits": "清 · 头饰 · 女",
+      "promptZh": "参考古风头饰：清风·旗人女式钿子，无人物头饰 · 旗人女式钿子",
+      "remoteThumb": "assets/head/H061-season-pure/front.png",
+      "remoteImage": "assets/head/H061-season-pure/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-009",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H062",
+      "name": "通用·素木单股簪",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-005",
+        "H062",
+        "通用",
+        "头饰",
+        "女"
+      ],
+      "traits": "通用 · 头饰 · 女",
+      "promptZh": "参考古风头饰：通用·素木单股簪，单股木簪，配日常束发。",
+      "remoteThumb": "assets/head/H062/front.png",
+      "remoteImage": "assets/head/H062/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-005",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H063",
+      "name": "通用·银云纹双股钗",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-006",
+        "H063",
+        "通用",
+        "头饰",
+        "女"
+      ],
+      "traits": "通用 · 头饰 · 女",
+      "promptZh": "参考古风头饰：通用·银云纹双股钗，双股银钗，云纹钗首。",
+      "remoteThumb": "assets/head/H063/front.png",
+      "remoteImage": "assets/head/H063/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-006",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H064",
+      "name": "通用·弧背木插梳",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-007",
+        "H064",
+        "通用",
+        "头饰",
+        "女"
+      ],
+      "traits": "通用 · 头饰 · 女",
+      "promptZh": "参考古风头饰：通用·弧背木插梳，半圆弧背与短梳齿。",
+      "remoteThumb": "assets/head/H064/front.png",
+      "remoteImage": "assets/head/H064/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-007",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H065",
+      "name": "汉风·垂叶金步摇（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HW-HAN-008",
+        "H065",
+        "汉",
+        "头饰",
+        "女"
+      ],
+      "traits": "汉 · 头饰 · 女",
+      "promptZh": "参考古风头饰：汉风·垂叶金步摇（创作款），单股簪身，枝形簪首悬垂叶状金片。",
+      "remoteThumb": "assets/head/H065/front.png",
+      "remoteImage": "assets/head/H065/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-HAN-008",
+        "headType": "headwear",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H066",
+      "name": "唐风·鎏金花纹插梳（创作款）",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HW-TANG-008",
+        "H066",
+        "唐",
+        "头饰",
+        "女"
+      ],
+      "traits": "唐 · 头饰 · 女",
+      "promptZh": "参考古风头饰：唐风·鎏金花纹插梳（创作款），宽扇形梳背，金色重瓣花纹。",
+      "remoteThumb": "assets/head/H066/front.png",
+      "remoteImage": "assets/head/H066/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-TANG-008",
+        "headType": "headwear",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H067",
+      "name": "宋风·丝绢簪花（创作款）",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-006",
+        "H067",
+        "宋",
+        "头饰",
+        "女"
+      ],
+      "traits": "宋 · 头饰 · 女",
+      "promptZh": "参考古风头饰：宋风·丝绢簪花（创作款），粉白绢花簇，短插柄。",
+      "remoteThumb": "assets/head/H067/front.png",
+      "remoteImage": "assets/head/H067/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-006",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H068",
+      "name": "元风·垂珠银额饰（创作款）",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HW-YUAN-007",
+        "H068",
+        "元",
+        "头饰",
+        "女"
+      ],
+      "traits": "元 · 头饰 · 女",
+      "promptZh": "参考古风头饰：元风·垂珠银额饰（创作款），银质额带，鬓侧垂挂串珠。",
+      "remoteThumb": "assets/head/H068/front.png",
+      "remoteImage": "assets/head/H068/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-YUAN-007",
+        "headType": "headwear",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H069",
+      "name": "明风·织绣镶玉抹额（创作款）",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-008",
+        "H069",
+        "明",
+        "头饰",
+        "女"
+      ],
+      "traits": "明 · 头饰 · 女",
+      "promptZh": "参考古风头饰：明风·织绣镶玉抹额（创作款），靛蓝织绣宽带，正面有小玉饰，背面系结。",
+      "remoteThumb": "assets/head/H069/front.png",
+      "remoteImage": "assets/head/H069/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-008",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H070",
+      "name": "清风·绒花发枝（创作款）",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-010",
+        "H070",
+        "清",
+        "头饰",
+        "女"
+      ],
+      "traits": "清 · 头饰 · 女",
+      "promptZh": "参考古风头饰：清风·绒花发枝（创作款），绒线花瓣与绿叶制成的插戴花枝。",
+      "remoteThumb": "assets/head/H070/front.png",
+      "remoteImage": "assets/head/H070/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-010",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H071",
+      "name": "汉风·中分垂节辫（创作款）",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-002",
+        "H071",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·中分垂节辫（创作款），中分束发，后颈垂一条分节束辫。",
+      "remoteThumb": "assets/head/H071/front.png",
+      "remoteImage": "assets/head/H071/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-002",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H072",
+      "name": "通用·前挑月牙髻",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-007",
+        "H072",
+        "通用",
+        "发型",
+        "女"
+      ],
+      "traits": "通用 · 发型 · 女",
+      "promptZh": "参考古风发型：通用·前挑月牙髻，一束横向月牙发环向前挑起。",
+      "remoteThumb": "assets/head/H072/front.png",
+      "remoteImage": "assets/head/H072/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-007",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H073",
+      "name": "通用·双鬓盘辫",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HS-GEN-008",
+        "H073",
+        "通用",
+        "发型",
+        "女"
+      ],
+      "traits": "通用 · 发型 · 女",
+      "promptZh": "参考古风发型：通用·双鬓盘辫，两侧辫子各自在耳侧盘成平贴圆形。",
+      "remoteThumb": "assets/head/H073/front.png",
+      "remoteImage": "assets/head/H073/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-GEN-008",
+        "headType": "hairstyle",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H074",
+      "name": "民国·中分低双辫与素带",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-001",
+        "H074",
+        "民国",
+        "发型",
+        "女",
+        "新中国（1949–1978）"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·中分低双辫与素带，中分低扎，两条麻花辫，末端系素带。 参考 金粉世家。",
+      "remoteThumb": "assets/head/H074/front.png",
+      "remoteImage": "assets/head/H074/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-001",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H075",
+      "name": "民国·偏分指推波纹短发",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-002",
+        "H075",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·偏分指推波纹短发，发侧波纹紧贴头形，短发收在后颈。 参考 情深深雨濛濛及民国烫发图像。",
+      "remoteThumb": "assets/head/H075/front.png",
+      "remoteImage": "assets/head/H075/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-002",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H076",
+      "name": "民国·偏分后梳短发",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-003",
+        "H076",
+        "民国",
+        "发型",
+        "男"
+      ],
+      "traits": "民国 · 发型 · 男",
+      "promptZh": "参考古风发型：民国·偏分后梳短发，发顶偏分，后梳，鬓侧收短。 参考 金粉世家。",
+      "remoteThumb": "assets/head/H076/front.png",
+      "remoteImage": "assets/head/H076/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-003",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H077",
+      "name": "民国·穆成英·侧分贴鬓低髻",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-004",
+        "H077",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·穆成英·侧分贴鬓低髻，侧分发片贴鬓，后颈低盘。 参考 《走马上任》官方主演剧照，后髻为延展。",
+      "remoteThumb": "assets/head/H077/front.png",
+      "remoteImage": "assets/head/H077/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-004",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H078",
+      "name": "民国·王老五·短寸头",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-005",
+        "H078",
+        "民国",
+        "发型",
+        "男",
+        "新中国（1949–1978）"
+      ],
+      "traits": "民国 · 发型 · 男",
+      "promptZh": "参考古风发型：民国·王老五·短寸头，头顶留短发，两鬓推短。 参考 《走马上任》官方主演剧照。",
+      "remoteThumb": "assets/head/H078/front.png",
+      "remoteImage": "assets/head/H078/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-005",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H079",
+      "name": "民国·白秀珠·低盘发配米白宽檐帽",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-006",
+        "H079",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·白秀珠·低盘发配米白宽檐帽，偏分低盘发搭米白宽檐洋帽和小珍珠耳饰。 参考 《金粉世家》白秀珠戴帽剧照。",
+      "remoteThumb": "assets/head/H079/front.png",
+      "remoteImage": "assets/head/H079/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-006",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H080",
+      "name": "五至七十年代·齐耳短发",
+      "category": "新中国（1949–1978）",
+      "categoryName": "新中国（1949–1978）",
+      "tags": [
+        "HS-PRC-001",
+        "H080",
+        "新中国（1949–1978）",
+        "发型",
+        "女"
+      ],
+      "traits": "新中国（1949–1978） · 发型 · 女",
+      "promptZh": "参考古风发型：五至七十年代·齐耳短发，自然黑色侧分齐耳短发，耳侧收拢，后颈齐整，可配女学生、女职工等日常造型。",
+      "remoteThumb": "assets/head/H080/front.png",
+      "remoteImage": "assets/head/H080/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-PRC-001",
+        "headType": "hairstyle",
+        "era": "新中国（1949–1978）",
+        "gender": "女",
+        "age": "",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H081",
+      "name": "宋风·婚嫁金珠花冠",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-007",
+        "H081",
+        "宋",
+        "头饰",
+        "女"
+      ],
+      "traits": "宋 · 头饰 · 女",
+      "promptZh": "参考古风头饰：宋风·婚嫁金珠花冠，黑色镂编冠架、金色花钗、青玉色饰件与短垂珠",
+      "remoteThumb": "assets/head/H081/front.png",
+      "remoteImage": "assets/head/H081/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-007",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H082",
+      "name": "民国·贴额蕾丝婚纱帽与双侧绢花",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-007",
+        "H082",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·贴额蕾丝婚纱帽与双侧绢花，黑发向后梳，发际在两鬓显露，象牙白花纹蕾丝帽贴合头顶；两侧绢花固定下垂的长蕾丝面纱。",
+      "remoteThumb": "assets/head/H082/front.png",
+      "remoteImage": "assets/head/H082/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-007",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H083",
+      "name": "清末民初·青蓝珐琅凤冠与红垂珠",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-008",
+        "H083",
+        "通用",
+        "头饰",
+        "女",
+        "清",
+        "民国"
+      ],
+      "traits": "通用 · 头饰 · 女",
+      "promptZh": "参考古风头饰：清末民初·青蓝珐琅凤冠与红垂珠，低弧镂空冠、青蓝珐琅花、金凤与两侧珊瑚色长垂珠",
+      "remoteThumb": "assets/head/H083/front.png",
+      "remoteImage": "assets/head/H083/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-008",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H084",
+      "name": "汉风·盘辫髻与紫珠弧梳",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-003",
+        "H084",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·盘辫髻与紫珠弧梳，两鬓盘辫、镂空弧梳和珠花",
+      "remoteThumb": "assets/head/H084/front.png",
+      "remoteImage": "assets/head/H084/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-003",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H085",
+      "name": "汉风·高垂发与双兽金钗",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-004",
+        "H085",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·高垂发与双兽金钗，拢高髻、双兽形金饰、向外垂金带与长直鬓发",
+      "remoteThumb": "assets/head/H085/front.png",
+      "remoteImage": "assets/head/H085/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-004",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H086",
+      "name": "汉风·宽环高髻与金叶垂玉",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-005",
+        "H086",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·宽环高髻与金叶垂玉，宽撑环形发架、金叶正饰、侧贴金花和青玉坠",
+      "remoteThumb": "assets/head/H086/front.png",
+      "remoteImage": "assets/head/H086/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-005",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H087",
+      "name": "汉风·垂鬓高髻与放射金冠",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-006",
+        "H087",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·垂鬓高髻与放射金冠，高髻顶端簇起细长金色羽枝，由中心向四周舒展，髻边缀小花，两侧留有直垂的鬓发。",
+      "remoteThumb": "assets/head/H087/front.png",
+      "remoteImage": "assets/head/H087/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-006",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H088",
+      "name": "汉风·贴鬓长发与粉白珠花",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-007",
+        "H088",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·贴鬓长发与粉白珠花，贴鬓后拢、斜列粉白珠花、珠丝小簪和长发",
+      "remoteThumb": "assets/head/H088/front.png",
+      "remoteImage": "assets/head/H088/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-007",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H089",
+      "name": "唐风·团髻与金羽垂叶钗",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-004",
+        "H089",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·团髻与金羽垂叶钗，圆束高髻、成对金羽和多支垂叶钗",
+      "remoteThumb": "assets/head/H089/front.png",
+      "remoteImage": "assets/head/H089/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-004",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H090",
+      "name": "唐风·高髻与金鸟红石步摇",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-005",
+        "H090",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·高髻与金鸟红石步摇，高髻、偏置金鸟主簪、红石花片和两鬓垂珠",
+      "remoteThumb": "assets/head/H090/front.png",
+      "remoteImage": "assets/head/H090/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-005",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H091",
+      "name": "唐风·双环髻与金栉钿",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-006",
+        "H091",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·双环髻与金栉钿，低双环、正中金栉、点珠花钿和细额缘",
+      "remoteThumb": "assets/head/H091/front.png",
+      "remoteImage": "assets/head/H091/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-006",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H093",
+      "name": "唐风·立髻与青珠金缀",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-007",
+        "H093",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·立髻与青珠金缀，紧拢立髻、青珠网、短金缀珠与细长挑针",
+      "remoteThumb": "assets/head/H093/front.png",
+      "remoteImage": "assets/head/H093/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-007",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H094",
+      "name": "宋风·侧卷髻与金枝珠花",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-002",
+        "H094",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·侧卷髻与金枝珠花，高侧卷髻、两层金枝小珠花与鬓银花",
+      "remoteThumb": "assets/head/H094/front.png",
+      "remoteImage": "assets/head/H094/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-002",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H095",
+      "name": "宋风·斜髻与蓝银簪组",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-003",
+        "H095",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·斜髻与蓝银簪组，斜挑扁卷髻、银丝弧簪和宝蓝小花组",
+      "remoteThumb": "assets/head/H095/front.png",
+      "remoteImage": "assets/head/H095/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-003",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H096",
+      "name": "宋风·团髻与折瓣绢花冠",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-004",
+        "H096",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·团髻与折瓣绢花冠，上拢团髻、折瓣绢花、堆叠小花与侧垂细珠",
+      "remoteThumb": "assets/head/H096/front.png",
+      "remoteImage": "assets/head/H096/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-004",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H097",
+      "name": "宋风·团髻与缠枝金芙蓉",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-005",
+        "H097",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·团髻与缠枝金芙蓉，团髻、缠枝金芙蓉和深红珠枝",
+      "remoteThumb": "assets/head/H097/front.png",
+      "remoteImage": "assets/head/H097/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-005",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H098",
+      "name": "宋风·高髻与赤珠婚冠",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-006",
+        "H098",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·高髻与赤珠婚冠，上拢高髻、立翅婚冠饰、赤珠细帘与两侧长坠",
+      "remoteThumb": "assets/head/H098/front.png",
+      "remoteImage": "assets/head/H098/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-006",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H099",
+      "name": "元风·双辫与蓝珠额链",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-003",
+        "H099",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风·双辫与蓝珠额链，双辫、花形蓝珠鬓饰、浅弧额链及银辫箍",
+      "remoteThumb": "assets/head/H099/front.png",
+      "remoteImage": "assets/head/H099/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-003",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H100",
+      "name": "元风·绣带垂辫与金纹额冠",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-004",
+        "H100",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风·绣带垂辫与金纹额冠，双垂辫、低弧金纹额冠、橙蓝中心圆石和双绣带",
+      "remoteThumb": "assets/head/H100/front.png",
+      "remoteImage": "assets/head/H100/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-004",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H101",
+      "name": "元风·长辫与银花宝石额箍",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-005",
+        "H101",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风·长辫与银花宝石额箍，粗辫、银质宽额箍、圆花宝石与蓝珠长缀",
+      "remoteThumb": "assets/head/H101/front.png",
+      "remoteImage": "assets/head/H101/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-005",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H102",
+      "name": "元风·双垂发与织金高冠",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-006",
+        "H102",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风·双垂发与织金高冠，双垂发、朱色高冠、青石扣和长绣帛",
+      "remoteThumb": "assets/head/H102/front.png",
+      "remoteImage": "assets/head/H102/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-006",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H103",
+      "name": "元风·高盘髻与双垂金簪",
+      "category": "元",
+      "categoryName": "元",
+      "tags": [
+        "HS-YUAN-007",
+        "H103",
+        "元",
+        "发型",
+        "女"
+      ],
+      "traits": "元 · 发型 · 女",
+      "promptZh": "参考古风发型：元风·高盘髻与双垂金簪，上收盘髻、金丝顶饰、金纹横簪和双侧细垂珠",
+      "remoteThumb": "assets/head/H103/front.png",
+      "remoteImage": "assets/head/H103/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-YUAN-007",
+        "headType": "hairstyle",
+        "era": "元",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H104",
+      "name": "明风·䯼髻与金丝挑心头面",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-002",
+        "H104",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·䯼髻与金丝挑心头面，深色䯼髻、金挑心、弧形分心和掩鬓",
+      "remoteThumb": "assets/head/H104/front.png",
+      "remoteImage": "assets/head/H104/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-002",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H105",
+      "name": "明风·高盘髻与蓝花金丝钗",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-003",
+        "H105",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·高盘髻与蓝花金丝钗，上提盘髻、蓝金花钗、细短坠和顶侧花针",
+      "remoteThumb": "assets/head/H105/front.png",
+      "remoteImage": "assets/head/H105/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-003",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H106",
+      "name": "明风·环髻与浅碧绢花",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-004",
+        "H106",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·环髻与浅碧绢花，对称侧环髻、浅碧绢花、浅灰花结和暗红束带",
+      "remoteThumb": "assets/head/H106/front.png",
+      "remoteImage": "assets/head/H106/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-004",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H107",
+      "name": "明风·高髻与金翎青石冠饰",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-005",
+        "H107",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·高髻与金翎青石冠饰，后拢高髻、放射状金翎、青蓝宝石和珠坠",
+      "remoteThumb": "assets/head/H107/front.png",
+      "remoteImage": "assets/head/H107/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-005",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H108",
+      "name": "明风·漆纱髻与金带花针",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-006",
+        "H108",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·漆纱髻与金带花针，深色高筒漆纱髻、两层嵌金围带与金花顶簪",
+      "remoteThumb": "assets/head/H108/front.png",
+      "remoteImage": "assets/head/H108/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-006",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H109",
+      "name": "清风·小两把头与蓝花玉簪",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-003",
+        "H109",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·小两把头与蓝花玉簪，紧凑小两把头、靛蓝花簇、浅玉叶、细红扁方",
+      "remoteThumb": "assets/head/H109/front.png",
+      "remoteImage": "assets/head/H109/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-003",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H110",
+      "name": "清风·横翼旗髻与青蓝簪花",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-004",
+        "H110",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·横翼旗髻与青蓝簪花，扁阔横翼、居中青蓝花簇、双侧小花与金色连接饰",
+      "remoteThumb": "assets/head/H110/front.png",
+      "remoteImage": "assets/head/H110/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-004",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H111",
+      "name": "清风·拢髻与满幅青蓝钿饰",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-005",
+        "H111",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·拢髻与满幅青蓝钿饰，拢髻、圆弧黑底、青蓝花蝶和红珠边缘",
+      "remoteThumb": "assets/head/H111/front.png",
+      "remoteImage": "assets/head/H111/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-005",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H112",
+      "name": "清风·高横翼与金凤红穗",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-006",
+        "H112",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·高横翼与金凤红穗，高横翼、金凤状主花、彩色辅花和两鬓红穗",
+      "remoteThumb": "assets/head/H112/front.png",
+      "remoteImage": "assets/head/H112/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-006",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H113",
+      "name": "清风·拢发软翅与银白团花",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-007",
+        "H113",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·拢发软翅与银白团花，弧形软翅、银白团花、短小后髻和白珠",
+      "remoteThumb": "assets/head/H113/front.png",
+      "remoteImage": "assets/head/H113/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-007",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H114",
+      "name": "清风·大拉翅与红绒花金蝶",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-008",
+        "H114",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·大拉翅与红绒花金蝶，大朵红绒花压在横阔的黑缎扇形旗头中央，两侧薄金蝶簪与长红丝穗，下方保留真实黑发和鬓角。",
+      "remoteThumb": "assets/head/H114/front.png",
+      "remoteImage": "assets/head/H114/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-008",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H115",
+      "name": "清风·弧鬓刘海与双蝶夹",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-009",
+        "H115",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·弧鬓刘海与双蝶夹，对应紫薇宫女时期，薄薄的分束前刘海，两鬓垫起成柔和弧线，后收盘发。小巧立体的对蝶发夹夹在左右鬓发上，无横翼。",
+      "remoteThumb": "assets/head/H115/front.png",
+      "remoteImage": "assets/head/H115/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-009",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H116",
+      "name": "清风·绣帽与橙纱垂珠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-010",
+        "H116",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·绣帽与橙纱垂珠，含香初登场的红色刺绣小帽、橙色轻纱从帽后垂下、浅珠垂边，保留黑发鬓角，面部开口留白，纱巾沿开口两侧垂下。",
+      "remoteThumb": "assets/head/H116/front.png",
+      "remoteImage": "assets/head/H116/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-010",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H117",
+      "name": "清风·王公红顶暖冠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-011",
+        "H117",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·王公红顶暖冠，厚而平整的深棕貂毛圆翻檐、红丝冠缨、层叠镂空金花座托起一颗红宝石。王公礼服冠。",
+      "remoteThumb": "assets/head/H117/front.png",
+      "remoteImage": "assets/head/H117/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-011",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H118",
+      "name": "清风·车夫宽檐竹笠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-012",
+        "H118",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·车夫宽檐竹笠，清末街头车夫所用的民间竹篾宽檐笠帽，微低的圆锥顶，展开的浅竹黄色宽檐，布质帽绳自然垂下。",
+      "remoteThumb": "assets/head/H118/front.png",
+      "remoteImage": "assets/head/H118/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-012",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H119",
+      "name": "清风·差役短缨毡暖帽",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HW-QING-013",
+        "H119",
+        "清",
+        "头饰",
+        "男"
+      ],
+      "traits": "清 · 头饰 · 男",
+      "promptZh": "参考古风头饰：清风·差役短缨毡暖帽，州县差役日常冬季暖帽创作，乌黑羊毛毡翻檐与暗红短丝缨，平实低矮、帽顶仅布结。",
+      "remoteThumb": "assets/head/H119/front.png",
+      "remoteImage": "assets/head/H119/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QING-013",
+        "headType": "headwear",
+        "era": "清",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H120",
+      "name": "清风·孝庄金丝冠与红珠",
+      "category": "清",
+      "categoryName": "清",
+      "tags": [
+        "HS-QING-011",
+        "H120",
+        "清",
+        "发型",
+        "女"
+      ],
+      "traits": "清 · 发型 · 女",
+      "promptZh": "参考古风发型：清风·孝庄金丝冠与红珠，孝庄宫廷造型，近头圆隆的礼冠轮廓，上部由层叠的小型金丝镂空饰件与红珠堆出纵向高度，红珠与金丝自深色发底浮起，保留拢起黑发与鬓角。",
+      "remoteThumb": "assets/head/H120/front.png",
+      "remoteImage": "assets/head/H120/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QING-011",
+        "headType": "hairstyle",
+        "era": "清",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H121",
+      "name": "明风·双长辫与褐色缠绳",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-007",
+        "H121",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·双长辫与褐色缠绳，额发中分向后拧，两条粗黑长辫垂在脸的两侧，尾端浅褐细绳缠数圈。",
+      "remoteThumb": "assets/head/H121/front.png",
+      "remoteImage": "assets/head/H121/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-007",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H122",
+      "name": "明风·银纹双侧高壁纱帽",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-009",
+        "H122",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风·银纹双侧高壁纱帽，低平前纱墙与两侧高耸帽壁，侧壁银色卷纹，黑色系绳。",
+      "remoteThumb": "assets/head/H122/front.png",
+      "remoteImage": "assets/head/H122/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-009",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H123",
+      "name": "明风·方筒束发纱帽与横簪",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-010",
+        "H123",
+        "明",
+        "头饰",
+        "女"
+      ],
+      "traits": "明 · 头饰 · 女",
+      "promptZh": "参考古风头饰：明风·方筒束发纱帽与横簪，细黑纱圆顶上立小方筒，方头横簪贯穿，帽沿一圈细珠点。",
+      "remoteThumb": "assets/head/H123/front.png",
+      "remoteImage": "assets/head/H123/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-010",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H124",
+      "name": "明风·半束长发与青纹髻冠",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-008",
+        "H124",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·半束长发与青纹髻冠，黑发半束，两侧长直发垂至胸前，顶髻用小巧青纹方冠收束。",
+      "remoteThumb": "assets/head/H124/front.png",
+      "remoteImage": "assets/head/H124/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-008",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H125",
+      "name": "明风·叠环高髻与横排金翠簪",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-009",
+        "H125",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·叠环高髻与横排金翠簪，正中分缝，上后方两层盘环髻，顶端和髻腰各嵌小片金翠花饰。",
+      "remoteThumb": "assets/head/H125/front.png",
+      "remoteImage": "assets/head/H125/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-009",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H126",
+      "name": "明风·武装圆髻与弯银簪",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-010",
+        "H126",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·武装圆髻与弯银簪，额发全向后紧梳，头顶低矮圆髻，用一支深色横簪与弯月形银饰固定。",
+      "remoteThumb": "assets/head/H126/front.png",
+      "remoteImage": "assets/head/H126/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-010",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H127",
+      "name": "明风·蓝金花戏冠与红绸垂带",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-011",
+        "H127",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·蓝金花戏冠与红绸垂带，蓝金花冠配白色珠饰，两鬓垂红绸花结，露出冠下黑发。",
+      "remoteThumb": "assets/head/H127/front.png",
+      "remoteImage": "assets/head/H127/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-011",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H128",
+      "name": "明风·蓝蝶花枝髻与珠穗",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-012",
+        "H128",
+        "明",
+        "发型",
+        "女"
+      ],
+      "traits": "明 · 发型 · 女",
+      "promptZh": "参考古风发型：明风·蓝蝶花枝髻与珠穗，中分盘髻上立蓝蝶与银蓝花枝，两侧有珠穗和金色小坠。",
+      "remoteThumb": "assets/head/H128/front.png",
+      "remoteImage": "assets/head/H128/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-012",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H129",
+      "name": "明风·直棱金髻冠与横簪",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HS-MING-013",
+        "H129",
+        "明",
+        "发型",
+        "男"
+      ],
+      "traits": "明 · 发型 · 男",
+      "promptZh": "参考古风发型：明风·直棱金髻冠与横簪，男发向后梳紧束于头顶，狭高金色髻冠有直棱，低座横贯一根细金簪。",
+      "remoteThumb": "assets/head/H129/front.png",
+      "remoteImage": "assets/head/H129/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-MING-013",
+        "headType": "hairstyle",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H130",
+      "name": "明风·高弧纱罩与团纹额饰武帽",
+      "category": "明",
+      "categoryName": "明",
+      "tags": [
+        "HW-MING-011",
+        "H130",
+        "明",
+        "头饰",
+        "男"
+      ],
+      "traits": "明 · 头饰 · 男",
+      "promptZh": "参考古风头饰：明风·高弧纱罩与团纹额饰武帽，前低后高的黑帽，外部立起高弧透纱罩，帽前圆形铜色纹章，帽沿金属小钉与黑色系绳。",
+      "remoteThumb": "assets/head/H130/front.png",
+      "remoteImage": "assets/head/H130/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-MING-011",
+        "headType": "headwear",
+        "era": "明",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H131",
+      "name": "宋风·行者披发与环形头箍",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-007",
+        "H131",
+        "宋",
+        "发型",
+        "男"
+      ],
+      "traits": "宋 · 发型 · 男",
+      "promptZh": "参考古风发型：宋风·行者披发与环形头箍，深色宽额带正中嵌铜色环，长发披垂两侧。",
+      "remoteThumb": "assets/head/H131/front.png",
+      "remoteImage": "assets/head/H131/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-007",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H132",
+      "name": "宋风·雪行翻檐毡笠",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HW-SONG-008",
+        "H132",
+        "宋",
+        "头饰",
+        "男"
+      ],
+      "traits": "宋 · 头饰 · 男",
+      "promptZh": "参考古风头饰：宋风·雪行翻檐毡笠，灰褐软毡帽，前檐翻起，两侧宽檐柔软下垂。",
+      "remoteThumb": "assets/head/H132/front.png",
+      "remoteImage": "assets/head/H132/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-SONG-008",
+        "headType": "headwear",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H133",
+      "name": "宋风·朱红软巾与新郎束髻",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-008",
+        "H133",
+        "宋",
+        "发型",
+        "男"
+      ],
+      "traits": "宋 · 发型 · 男",
+      "promptZh": "参考古风发型：宋风·朱红软巾与新郎束髻，朱红织金软巾斜裹顶髻，以横簪固定，巾尾由侧结下垂。",
+      "remoteThumb": "assets/head/H133/front.png",
+      "remoteImage": "assets/head/H133/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-008",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H134",
+      "name": "宋风·交叠环髻与细金叶簪",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-009",
+        "H134",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·交叠环髻与细金叶簪，竖立发环与前髻交叠，左右分插金叶珠枝与小花簪。",
+      "remoteThumb": "assets/head/H134/front.png",
+      "remoteImage": "assets/head/H134/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-009",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H135",
+      "name": "宋风·飞环髻与红绸花结",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-010",
+        "H135",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·飞环髻与红绸花结，双环髻围红绸花结和金色小簪，两条细红带从髻后垂下。",
+      "remoteThumb": "assets/head/H135/front.png",
+      "remoteImage": "assets/head/H135/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-010",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H136",
+      "name": "宋风·高耸金枝冠与额前赤坠",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-011",
+        "H136",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·高耸金枝冠与额前赤坠，中分贴鬓，髻上金叶枝条向外舒展，额前垂红珠。",
+      "remoteThumb": "assets/head/H136/front.png",
+      "remoteImage": "assets/head/H136/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-011",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H137",
+      "name": "宋风·折翼花钗冠与长珠串",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-012",
+        "H137",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·折翼花钗冠与长珠串，青蓝凤纹花冠配红额边，两侧有折翼花片和长珠串。",
+      "remoteThumb": "assets/head/H137/front.png",
+      "remoteImage": "assets/head/H137/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-012",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H138",
+      "name": "宋风·绞辫绕顶与粉蝶簪",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-013",
+        "H138",
+        "宋",
+        "发型",
+        "女"
+      ],
+      "traits": "宋 · 发型 · 女",
+      "promptZh": "参考古风发型：宋风·绞辫绕顶与粉蝶簪，粗绞辫绕顶，侧插粉白蝶簪，鬓下垂细辫。",
+      "remoteThumb": "assets/head/H138/front.png",
+      "remoteImage": "assets/head/H138/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-013",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H139",
+      "name": "宋风·素巾裹髻与垂巾",
+      "category": "宋",
+      "categoryName": "宋",
+      "tags": [
+        "HS-SONG-014",
+        "H139",
+        "宋",
+        "发型",
+        "男"
+      ],
+      "traits": "宋 · 发型 · 男",
+      "promptZh": "参考古风发型：宋风·素巾裹髻与垂巾，灰黑素巾包裹顶髻，宽巾尾从结处沿一侧垂下。",
+      "remoteThumb": "assets/head/H139/front.png",
+      "remoteImage": "assets/head/H139/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-SONG-014",
+        "headType": "hairstyle",
+        "era": "宋",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H140",
+      "name": "唐风·白羽蝶花髻",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-008",
+        "H140",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·白羽蝶花髻，白色羽瓣与蝶形簪花围绕盘髻，两鬓露出黑发。",
+      "remoteThumb": "assets/head/H140/front.png",
+      "remoteImage": "assets/head/H140/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-008",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H141",
+      "name": "唐风·叠珠额链与朱纱覆髻",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-009",
+        "H141",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·叠珠额链与朱纱覆髻，朱纱从髻顶垂下，额前叠挂紫珠链和金色坠珠。",
+      "remoteThumb": "assets/head/H141/front.png",
+      "remoteImage": "assets/head/H141/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-009",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H142",
+      "name": "唐风·贴鬓后髻与单朵紫绢花",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-010",
+        "H142",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·贴鬓后髻与单朵紫绢花，黑发贴鬓向后低盘，髻侧簪一朵淡紫绢花，旁配小花苞与深紫细簪。",
+      "remoteThumb": "assets/head/H142/front.png",
+      "remoteImage": "assets/head/H142/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-010",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H143",
+      "name": "唐风·金钿花树与双侧长步摇",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-011",
+        "H143",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·金钿花树与双侧长步摇，两侧环髻横插扇形金饰，前髻嵌镂空金钿，两鬓垂长步摇。",
+      "remoteThumb": "assets/head/H143/front.png",
+      "remoteImage": "assets/head/H143/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-011",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H144",
+      "name": "唐风·高卷髻与双层横金梳",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-012",
+        "H144",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·高卷髻与双层横金梳，高卷髻前嵌蓝金饰，两侧各平插两层金梳。",
+      "remoteThumb": "assets/head/H144/front.png",
+      "remoteImage": "assets/head/H144/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-012",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H145",
+      "name": "唐风·斜折髻与白色长横笄",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-013",
+        "H145",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·斜折髻与白色长横笄，高髻向一侧折卷，白色扁笄横贯髻身，底部饰金花。",
+      "remoteThumb": "assets/head/H145/front.png",
+      "remoteImage": "assets/head/H145/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-013",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H146",
+      "name": "唐风·蓬松灰发髻与木簪",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-014",
+        "H146",
+        "唐",
+        "发型",
+        "男"
+      ],
+      "traits": "唐 · 发型 · 男",
+      "promptZh": "参考古风发型：唐风·蓬松灰发髻与木簪，灰黑发丝松盘成高髻，以斜木簪固定，两鬓留散发。",
+      "remoteThumb": "assets/head/H146/front.png",
+      "remoteImage": "assets/head/H146/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-014",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H147",
+      "name": "唐风·素白抹额与黑发髻",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-015",
+        "H147",
+        "唐",
+        "发型",
+        "男"
+      ],
+      "traits": "唐 · 发型 · 男",
+      "promptZh": "参考古风发型：唐风·素白抹额与黑发髻，宽白布抹额横过发际，黑发向后束成圆髻。",
+      "remoteThumb": "assets/head/H147/front.png",
+      "remoteImage": "assets/head/H147/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-015",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H148",
+      "name": "唐风·镂空银冠与束髻",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-016",
+        "H148",
+        "唐",
+        "发型",
+        "男"
+      ],
+      "traits": "唐 · 发型 · 男",
+      "promptZh": "参考古风发型：唐风·镂空银冠与束髻，黑发拢起束髻，佩戴回纹镂空银冠和细横簪。",
+      "remoteThumb": "assets/head/H148/front.png",
+      "remoteImage": "assets/head/H148/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-016",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H149",
+      "name": "唐风·细辫双环与红结小花",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-017",
+        "H149",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·细辫双环与红结小花，薄刘海上方，两束细辫绕成窄环，髻侧系红结、点小花，辫尾自然垂下。",
+      "remoteThumb": "assets/head/H149/front.png",
+      "remoteImage": "assets/head/H149/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-017",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H150",
+      "name": "唐风·双折髻与粉绦垂结",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-018",
+        "H150",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·双折髻与粉绦垂结，齐刘海两侧各折起一束黑发，粉色丝绦穿过发环，长穗垂在鬓边。",
+      "remoteThumb": "assets/head/H150/front.png",
+      "remoteImage": "assets/head/H150/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-018",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H151",
+      "name": "唐风·贴鬓高髻与片金垂珠冠",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-019",
+        "H151",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·贴鬓高髻与片金垂珠冠，两鬓向外拢起，冠前嵌彩石，横排金叶下疏疏垂着珠链。",
+      "remoteThumb": "assets/head/H151/front.png",
+      "remoteImage": "assets/head/H151/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-019",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H152",
+      "name": "唐风·月牙髻与金叶额箍",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-020",
+        "H152",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·月牙髻与金叶额箍，宽扁的月牙髻向两侧展开，细金叶链环绕髻腰，白花从髻后露出。",
+      "remoteThumb": "assets/head/H152/front.png",
+      "remoteImage": "assets/head/H152/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-020",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H153",
+      "name": "唐风·偏圆髻与大朵牡丹",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-021",
+        "H153",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·偏圆髻与大朵牡丹，圆润偏髻的一侧簪着大朵粉牡丹，另一侧点缀小金菊。",
+      "remoteThumb": "assets/head/H153/front.png",
+      "remoteImage": "assets/head/H153/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-021",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H154",
+      "name": "唐风·放射金羽舞冠与盘髻",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-022",
+        "H154",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·放射金羽舞冠与盘髻，细长金羽从盘髻上方呈扇形展开，中央最高，两鬓垂着短金坠。",
+      "remoteThumb": "assets/head/H154/front.png",
+      "remoteImage": "assets/head/H154/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-022",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H155",
+      "name": "唐风·青花银枝与宽横髻",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-023",
+        "H155",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·青花银枝与宽横髻，宽横髻上簪浅蓝花簇与分枝银饰，中央的银蓝花结两侧垂下细坠。",
+      "remoteThumb": "assets/head/H155/front.png",
+      "remoteImage": "assets/head/H155/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-023",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H156",
+      "name": "唐风·银蝶高筒髻与扇簪",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-024",
+        "H156",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·银蝶高筒髻与扇簪，高筒髻前扣银蝶，两侧簪粉花，水滴形簪尾从髻后向外展开。",
+      "remoteThumb": "assets/head/H156/front.png",
+      "remoteImage": "assets/head/H156/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-024",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H157",
+      "name": "唐风·层叠鬓卷与金橙花钗",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-025",
+        "H157",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·层叠鬓卷与金橙花钗，鬓发卷成数层圆环，髻顶簪两簇金橙花钗，链饰沿发卷垂落。",
+      "remoteThumb": "assets/head/H157/front.png",
+      "remoteImage": "assets/head/H157/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-025",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H158",
+      "name": "唐风·齐额包髻与红珠网链",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-026",
+        "H158",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·齐额包髻与红珠网链，黑发在额前齐平，两侧盘成圆包髻，额前的金色链网间缀红珠。",
+      "remoteThumb": "assets/head/H158/front.png",
+      "remoteImage": "assets/head/H158/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-026",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H159",
+      "name": "唐风·莲瓣髻与玫红簪花",
+      "category": "唐",
+      "categoryName": "唐",
+      "tags": [
+        "HS-TANG-027",
+        "H159",
+        "唐",
+        "发型",
+        "女"
+      ],
+      "traits": "唐 · 发型 · 女",
+      "promptZh": "参考古风发型：唐风·莲瓣髻与玫红簪花，深紫色尖瓣在髻顶叠成莲花，下方卷发绕浅金珠链，髻间点缀玫红簪花。",
+      "remoteThumb": "assets/head/H159/front.png",
+      "remoteImage": "assets/head/H159/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-TANG-027",
+        "headType": "hairstyle",
+        "era": "唐",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H160",
+      "name": "汉风·双卷髻与额心小花",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-008",
+        "H160",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·双卷髻与额心小花，额前留疏齐刘海，两束黑发从中分处向两边卷起，在中央以一枚小粉花收束。",
+      "remoteThumb": "assets/head/H160/front.png",
+      "remoteImage": "assets/head/H160/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-008",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H161",
+      "name": "汉风·斜分鬓卷与对称银花",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-009",
+        "H161",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·斜分鬓卷与对称银花，额发深斜分贴额，两鬓卷发各贴一枚明亮银色花片，后方一束直发下垂。",
+      "remoteThumb": "assets/head/H161/front.png",
+      "remoteImage": "assets/head/H161/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-009",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H162",
+      "name": "汉风·高拱髻与横簪垂链",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-010",
+        "H162",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·高拱髻与横簪垂链，额前的黑发向上高拱，后髻宽大；髻顶点缀镂空金花，两侧水平伸出细金簪，一侧悬坠金链。",
+      "remoteThumb": "assets/head/H162/front.png",
+      "remoteImage": "assets/head/H162/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-010",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H163",
+      "name": "汉风·束顶髻与双翅金饰",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-011",
+        "H163",
+        "汉",
+        "发型",
+        "女",
+        "儿童"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·束顶髻与双翅金饰，黑发向后梳紧，在头顶收为紧凑发髻；中央金饰双翅尖细向上，两旁金羽斜挑，轮廓轻巧。",
+      "remoteThumb": "assets/head/H163/front.png",
+      "remoteImage": "assets/head/H163/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-011",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "儿童",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H164",
+      "name": "汉风·斜折高髻与细花簪",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-012",
+        "H164",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·斜折高髻与细花簪，高髻由一束黑发斜折而成，保留明显的折角；细小的深紫与银色花簪沿两侧点缀。",
+      "remoteThumb": "assets/head/H164/front.png",
+      "remoteImage": "assets/head/H164/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-012",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H165",
+      "name": "汉风·高髻与横贯长笄",
+      "category": "汉",
+      "categoryName": "汉",
+      "tags": [
+        "HS-HAN-013",
+        "H165",
+        "汉",
+        "发型",
+        "女"
+      ],
+      "traits": "汉 · 发型 · 女",
+      "promptZh": "参考古风发型：汉风·高髻与横贯长笄，紧凑黑髻正面嵌银色小饰，细长深色横笄穿过髻底向两边伸出，脸侧各垂一束黑发。",
+      "remoteThumb": "assets/head/H165/front.png",
+      "remoteImage": "assets/head/H165/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-HAN-013",
+        "headType": "hairstyle",
+        "era": "汉",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H166",
+      "name": "民国·齐刘海长直发与细发箍",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-008",
+        "H166",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·齐刘海长直发与细发箍，前额是轻薄齐刘海，黑色长直发披在身后，细窄浅色发箍横过头顶。",
+      "remoteThumb": "assets/head/H166/front.png",
+      "remoteImage": "assets/head/H166/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-008",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H167",
+      "name": "民国·斜刘海与外翻短卷",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-009",
+        "H167",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·斜刘海与外翻短卷，额发向一侧斜扫，鬓发烫出蓬松的大卷，发梢在两颊外侧向外翻起。",
+      "remoteThumb": "assets/head/H167/front.png",
+      "remoteImage": "assets/head/H167/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-009",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H168",
+      "name": "民国·中分侧卷与披发",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-010",
+        "H168",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·中分侧卷与披发，前发中分，左右鬓发各向后卷成一条紧贴头形的长脊，在后方收拢；其余长直发自然披下。",
+      "remoteThumb": "assets/head/H168/front.png",
+      "remoteImage": "assets/head/H168/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-010",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H169",
+      "name": "民国·齐额短刘海与长穗程程辫",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-011",
+        "H169",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·齐额短刘海与长穗程程辫，浓密短刘海平齐落在眉上，两侧低编黑色麻花辫，在辫身中段束住，下半段留醒目的长直发穗。",
+      "remoteThumb": "assets/head/H169/front.png",
+      "remoteImage": "assets/head/H169/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-011",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H170",
+      "name": "民国·贴额碎刘海与拢发",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-012",
+        "H170",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·贴额碎刘海与拢发，黑发贴着头形向后收拢，额前梳下几绺长短不一的细碎短发，露出两鬓，整体简素。",
+      "remoteThumb": "assets/head/H170/front.png",
+      "remoteImage": "assets/head/H170/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-012",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H171",
+      "name": "民国·斜戴小礼帽与收拢短卷",
+      "category": "民国",
+      "categoryName": "民国",
+      "tags": [
+        "HS-ROC-013",
+        "H171",
+        "民国",
+        "发型",
+        "女"
+      ],
+      "traits": "民国 · 发型 · 女",
+      "promptZh": "参考古风发型：民国·斜戴小礼帽与收拢短卷，黑色短卷发向后收拢，前额斜落一片弧形刘海，头顶一侧斜扣一顶小巧的深蓝色舞台礼帽。",
+      "remoteThumb": "assets/head/H171/front.png",
+      "remoteImage": "assets/head/H171/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-ROC-013",
+        "headType": "hairstyle",
+        "era": "民国",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H172",
+      "name": "秦·士卒右偏圆髻",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-001",
+        "H172",
+        "秦",
+        "发型",
+        "男"
+      ],
+      "traits": "秦 · 发型 · 男",
+      "promptZh": "参考古风发型：秦·士卒右偏圆髻，黑发收拢，在佩戴者头顶右侧盘成紧实圆髻。",
+      "remoteThumb": "assets/head/H172/front.png",
+      "remoteImage": "assets/head/H172/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-001",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H173",
+      "name": "秦·文吏系带长冠",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HW-QIN-001",
+        "H173",
+        "秦",
+        "头饰",
+        "男"
+      ],
+      "traits": "秦 · 头饰 · 男",
+      "promptZh": "参考古风头饰：秦·文吏系带长冠，深褐双板冠体，两侧冠带结于颌下。",
+      "remoteThumb": "assets/head/H173/front.png",
+      "remoteImage": "assets/head/H173/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QIN-001",
+        "headType": "headwear",
+        "era": "秦",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H174",
+      "name": "秦风·惠文后编髻垂饰",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-002",
+        "H174",
+        "秦",
+        "发型",
+        "女"
+      ],
+      "traits": "秦 · 发型 · 女",
+      "promptZh": "参考古风发型：秦风·惠文后编髻垂饰，编发高髻，两侧垂饰衬长发。",
+      "remoteThumb": "assets/head/H174/front.png",
+      "remoteImage": "assets/head/H174/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-002",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H175",
+      "name": "秦风·宫廷横簪盘髻",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-003",
+        "H175",
+        "秦",
+        "发型",
+        "女"
+      ],
+      "traits": "秦 · 发型 · 女",
+      "promptZh": "参考古风发型：秦风·宫廷横簪盘髻，双团盘髻收起长发，金色横簪两端外露。",
+      "remoteThumb": "assets/head/H175/front.png",
+      "remoteImage": "assets/head/H175/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-003",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H176",
+      "name": "秦风·秦王玄冕",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HW-QIN-002",
+        "H176",
+        "秦",
+        "头饰",
+        "男"
+      ],
+      "traits": "秦 · 头饰 · 男",
+      "promptZh": "参考古风头饰：秦风·秦王玄冕，黑色冕板下垂珠旒，两侧系带。珠数及纹饰为摄影设计。",
+      "remoteThumb": "assets/head/H176/front.png",
+      "remoteImage": "assets/head/H176/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QIN-002",
+        "headType": "headwear",
+        "era": "秦",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H177",
+      "name": "秦风·公主折环披发",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-004",
+        "H177",
+        "秦",
+        "发型",
+        "女"
+      ],
+      "traits": "秦 · 发型 · 女",
+      "promptZh": "参考古风发型：秦风·公主折环披发，黑发折回形成单个高环，环根银饰与后方长发呼应。",
+      "remoteThumb": "assets/head/H177/front.png",
+      "remoteImage": "assets/head/H177/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-004",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H178",
+      "name": "秦风·宣太后提梁饰盘髻",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-005",
+        "H178",
+        "秦",
+        "发型",
+        "女"
+      ],
+      "traits": "秦 · 发型 · 女",
+      "promptZh": "参考古风发型：秦风·宣太后提梁饰盘髻，弧形铜色提梁饰跨在高盘髻两侧。",
+      "remoteThumb": "assets/head/H178/front.png",
+      "remoteImage": "assets/head/H178/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-005",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H179",
+      "name": "秦风·拨形簪侧束长发",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-006",
+        "H179",
+        "秦",
+        "发型",
+        "女"
+      ],
+      "traits": "秦 · 发型 · 女",
+      "promptZh": "参考古风发型：秦风·拨形簪侧束长发，偏侧长发配高盘髻，拨片形簪斜穿发髻。剧中簪式有后代元素。",
+      "remoteThumb": "assets/head/H179/front.png",
+      "remoteImage": "assets/head/H179/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-006",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H180",
+      "name": "秦风·军吏双卷尾冠",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HW-QIN-003",
+        "H180",
+        "秦",
+        "头饰",
+        "男"
+      ],
+      "traits": "秦 · 头饰 · 男",
+      "promptZh": "参考古风头饰：秦风·军吏双卷尾冠，深赭织冠上方两片回卷，冠带下垂。",
+      "remoteThumb": "assets/head/H180/front.png",
+      "remoteImage": "assets/head/H180/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-QIN-003",
+        "headType": "headwear",
+        "era": "秦",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H181",
+      "name": "秦风·宫中素面低髻",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-007",
+        "H181",
+        "秦",
+        "发型",
+        "女"
+      ],
+      "traits": "秦 · 发型 · 女",
+      "promptZh": "参考古风发型：秦风·宫中素面低髻，中分贴鬓，后发收向低处，保留素净的正面轮廓。",
+      "remoteThumb": "assets/head/H181/front.png",
+      "remoteImage": "assets/head/H181/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-007",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H182",
+      "name": "秦风·武士束带编辫扁髻",
+      "category": "秦",
+      "categoryName": "秦",
+      "tags": [
+        "HS-QIN-008",
+        "H182",
+        "秦",
+        "发型",
+        "男"
+      ],
+      "traits": "秦 · 发型 · 男",
+      "promptZh": "参考古风发型：秦风·武士束带编辫扁髻，多股黑辫折回束成扁髻，根部用布带打结。",
+      "remoteThumb": "assets/head/H182/front.png",
+      "remoteImage": "assets/head/H182/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HS-QIN-008",
+        "headType": "hairstyle",
+        "era": "秦",
+        "gender": "男",
+        "age": "成年",
+        "localOnly": true
+      }
+    },
+    {
+      "id": "H184",
+      "name": "牡丹绢花垂珠步摇",
+      "category": "通用",
+      "categoryName": "通用",
+      "tags": [
+        "HW-GEN-010",
+        "H184",
+        "通用",
+        "头饰",
+        "女"
+      ],
+      "traits": "通用 · 头饰 · 女",
+      "promptZh": "参考古风头饰：牡丹绢花垂珠步摇，胭脂粉牡丹绢花配浅蓝花钿、细金枝与珍珠，步摇短链与长珠串分别垂落。",
+      "remoteThumb": "assets/head/H184/front.png",
+      "remoteImage": "assets/head/H184/front.png",
+      "source": "third-party",
+      "author": "ban-ge / hanfu-pose (MIT)",
+      "meta": {
+        "displayCode": "HW-GEN-010",
+        "headType": "headwear",
+        "era": "通用",
+        "gender": "女",
+        "age": "成年",
+        "localOnly": true
+      }
+    }
+  ]
+}
