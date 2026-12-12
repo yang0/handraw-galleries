@@ -215,6 +215,32 @@
         "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
         "mirrorUrl": "https://gitee.com/yang02010/hanfu-pose-heads"
       }
+    },
+    {
+      "id": "pose-lineart",
+      "version": "1.0.0",
+      "name": "光影有招 · 姿势线稿",
+      "nameEn": "Pose Lineart Gallery",
+      "badge": "608 张九宫格线稿",
+      "description": "608 张九宫格拍照姿势线稿集，覆盖日常休闲、裙装姿态、道具互动、坐姿参考与古风汉服。姿势线稿来源：pigthree · https://github.com/pig3three/pose-lineart-gallery",
+      "author": "pigthree",
+      "license": "Custom Attribution 1.0 (pigthree)",
+      "homepage": "https://github.com/pig3three/pose-lineart-gallery",
+      "categories": ["pose"],
+      "labels": ["official-curated", "open-source", "local-only"],
+      "localOnly": true,
+      "promptRole": "pose",
+      "supportsRefImage": true,
+      "source": {
+        "type": "json",
+        "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/pose-lineart/pose-lineart.json",
+        "mirrors": {
+          "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/pose-lineart/pose-lineart.json",
+          "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/pose-lineart/pose-lineart.json"
+        },
+        "upstreamUrl": "https://github.com/pig3three/pose-lineart-gallery",
+        "mirrorUrl": "https://gitee.com/yang02010/pose-lineart-gallery"
+      }
     }
   ]
 }
