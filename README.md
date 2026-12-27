@@ -22,6 +22,9 @@
 | `hanfu-poses` | 汉服姿态图鉴（163组 × 5视角+拟拍） | `pose` | `json`（标准多变体） | `1.0.1` | CC-BY-4.0 | [GitHub 上游](https://github.com/ban-ge/hanfu-pose) / [Gitee 镜像](https://gitee.com/yang02010/hanfu-pose-poses) |
 | `hanfu-costumes` | 汉服衣装图鉴（309 套服饰） | `costume` | `json`（标准清单） | `1.0.1` | CC-BY-4.0 | [GitHub 上游](https://github.com/ban-ge/hanfu-pose) / [Gitee 镜像](https://gitee.com/yang02010/hanfu-pose-costumes) |
 | `hanfu-heads` | 汉服发饰图鉴（182 组发饰） | `portrait` | `json`（标准清单） | `1.0.1` | CC-BY-4.0 | [GitHub 上游](https://github.com/ban-ge/hanfu-pose) / [Gitee 镜像](https://gitee.com/yang02010/hanfu-pose-heads) |
+| `pose-lineart` | 光影有招 · 姿势线稿（608 张九宫格线稿） | `pose` | `json`（标准清单） | `1.0.0` | [Custom Attribution 1.0 (pigthree)](galleries/pose-lineart/LICENSE)（非标准 MIT） | [GitHub 上游](https://github.com/pig3three/pose-lineart-gallery) / [Gitee 镜像](https://gitee.com/yang02010/pose-lineart-gallery) |
+
+> **署名与许可说明**：`pose-lineart`（姿势线稿来源：pigthree · https://github.com/pig3three/pose-lineart-gallery）采用自定义宽松署名许可 [`Custom Attribution 1.0 (pigthree)`](galleries/pose-lineart/LICENSE)（参考 MIT 授权形式并附带署名要求，**并非未经修改的标准 MIT 许可证**）；允许包括商业使用在内的免费使用、修改与分发，但须保留版权声明、作者与原仓库链接及许可全文，且不得暗示作者背书，亦不授予原参考图片相关的第三方版权、肖像权、隐私权或商标权。
 
 ## 如何提交新图库（PR 投稿）
 
