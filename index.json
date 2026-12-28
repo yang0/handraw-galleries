@@ -9,6 +9,7 @@
     "en": "Official extension gallery plugin market for Handraw. All galleries follow the unified Format 1 interface, accept community PRs, and install locally on demand."
   },
   "mirrors": {
+    "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-galleries/raw/index.json?ref=main",
     "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/index.json",
     "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/index.json"
   },
@@ -78,6 +79,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-poses.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-gallery-ruic-poseatlas/raw/galleries/ruic-poses.json?ref=main",
           "gitee": "https://handraw-style.com/static/client/galleries/ruic-poses-v1.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-poses.json"
         },
@@ -104,6 +106,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-costumes.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-gallery-ruic-poseatlas/raw/galleries/ruic-costumes.json?ref=main",
           "gitee": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas/raw/main/galleries/ruic-costumes.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-costumes.json"
         },
@@ -130,6 +133,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-faces.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-gallery-ruic-poseatlas/raw/galleries/ruic-faces.json?ref=main",
           "gitee": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas/raw/main/galleries/ruic-faces.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-faces.json"
         },
@@ -157,6 +161,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-poses.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-galleries/raw/galleries/hanfu-pose/hanfu-poses.json?ref=main",
           "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/hanfu-pose/hanfu-poses.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-poses.json"
         },
@@ -183,6 +188,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-costumes.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-galleries/raw/galleries/hanfu-pose/hanfu-costumes.json?ref=main",
           "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/hanfu-pose/hanfu-costumes.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-costumes.json"
         },
@@ -209,6 +215,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-heads.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-galleries/raw/galleries/hanfu-pose/hanfu-heads.json?ref=main",
           "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/hanfu-pose/hanfu-heads.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-heads.json"
         },
@@ -235,6 +242,7 @@
         "type": "json",
         "url": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/pose-lineart/pose-lineart.json",
         "mirrors": {
+          "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-galleries/raw/galleries/pose-lineart/pose-lineart.json?ref=main",
           "gitee": "https://gitee.com/yang02010/handraw-galleries/raw/main/galleries/pose-lineart/pose-lineart.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/pose-lineart/pose-lineart.json"
         },
