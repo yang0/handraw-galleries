@@ -80,11 +80,11 @@
         "url": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-poses.json",
         "mirrors": {
           "atomgit": "https://api.atomgit.com/api/v5/repos/yang0/handraw-gallery-ruic-poseatlas/raw/galleries/ruic-poses.json?ref=main",
-          "gitee": "https://handraw-style.com/static/client/galleries/ruic-poses-v1.json",
+          "official": "https://handraw-style.com/static/client/galleries/ruic-poses-v1.json",
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-poses.json"
         },
         "upstreamUrl": "https://github.com/yang0/handraw-gallery-ruic-poseatlas",
-        "mirrorUrl": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-gallery-ruic-poseatlas"
       }
     },
     {
@@ -111,7 +111,7 @@
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-costumes.json"
         },
         "upstreamUrl": "https://github.com/yang0/handraw-gallery-ruic-poseatlas",
-        "mirrorUrl": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-gallery-ruic-poseatlas"
       }
     },
     {
@@ -138,7 +138,7 @@
           "github": "https://raw.githubusercontent.com/yang0/handraw-gallery-ruic-poseatlas/main/galleries/ruic-faces.json"
         },
         "upstreamUrl": "https://github.com/yang0/handraw-gallery-ruic-poseatlas",
-        "mirrorUrl": "https://gitee.com/yang02010/handraw-gallery-ruic-poseatlas"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-gallery-ruic-poseatlas"
       }
     },
     {
@@ -166,7 +166,7 @@
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-poses.json"
         },
         "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
-        "mirrorUrl": "https://gitee.com/yang02010/hanfu-pose-poses"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-galleries"
       }
     },
     {
@@ -193,7 +193,7 @@
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-costumes.json"
         },
         "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
-        "mirrorUrl": "https://gitee.com/yang02010/hanfu-pose-costumes"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-galleries"
       }
     },
     {
@@ -220,7 +220,7 @@
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/hanfu-pose/hanfu-heads.json"
         },
         "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
-        "mirrorUrl": "https://gitee.com/yang02010/hanfu-pose-heads"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-galleries"
       }
     },
     {
@@ -247,7 +247,7 @@
           "github": "https://raw.githubusercontent.com/yang0/handraw-galleries/main/galleries/pose-lineart/pose-lineart.json"
         },
         "upstreamUrl": "https://github.com/pig3three/pose-lineart-gallery",
-        "mirrorUrl": "https://gitee.com/yang02010/pose-lineart-gallery"
+        "mirrorUrl": "https://atomgit.com/yang0/handraw-galleries"
       }
     }
   ]
