@@ -4,7 +4,8 @@
  *
  * Validates:
  * 1. Market registry `index.json` schema, unique IDs, non-reserved IDs, standard source types (`json` | `zip`), HTTPS URLs.
- * 2. With `--check-remote`: fetches each gallery's manifest URL (falling back across declared mirrors)
+ * 2. With `--check-remote`: fetches ALL declared manifest URLs and mirrors (never stopping at the first),
+ *    warns on dead secondary mirrors / missing attribution, fails only when ALL mirrors fail or schema is invalid,
  *    and validates that every `json` gallery conforms to Handraw Standard Gallery Manifest Format 1.
  *
  * Usage:
@@ -56,6 +57,9 @@ function validateStandardGalleryManifest(doc, expectedId, sourceLabel) {
   if (typeof doc.name !== 'string' || !doc.name.trim()) {
     fail(`[${expectedId}] ${sourceLabel}: manifest "name" is required`);
   }
+  if (typeof doc.attribution !== 'string' || !doc.attribution.trim()) {
+    warn(`[${expectedId}] ${sourceLabel}: top-level "attribution" header is missing (recommended)`);
+  }
   if (doc.imageMirrors !== undefined) {
     if (!doc.imageMirrors || typeof doc.imageMirrors !== 'object' || Array.isArray(doc.imageMirrors)) {
       fail(`[${expectedId}] ${sourceLabel}: "imageMirrors" must be an object mapping mirror name -> https:// base URL`);
@@ -94,6 +98,9 @@ function validateStandardGalleryManifest(doc, expectedId, sourceLabel) {
     if (typeof it.name !== 'string' || !it.name.trim()) {
       fail(`[${expectedId}] items[${i}] (${itemId}): "name" is required`);
     }
+    if (it.sensitive !== undefined && typeof it.sensitive !== 'boolean') {
+      fail(`[${expectedId}] items[${i}] (${itemId}): "sensitive" must be a boolean when present`);
+    }
     for (const f of ['image', 'thumb', 'remoteImage', 'remoteThumb']) {
       if (it[f] && !isHttpsUrl(it[f]) && hasPathTraversal(it[f])) {
         fail(`[${expectedId}] items[${i}] (${itemId}): unsafe relative path in "${f}": ${it[f]}`);
@@ -120,6 +127,9 @@ function validateStandardGalleryManifest(doc, expectedId, sourceLabel) {
         if (!v.image && !v.thumb && !v.remoteImage && !v.remoteThumb) {
           fail(`[${expectedId}] items[${i}] (${itemId}) variant "${vk}" has no image/remoteImage`);
         }
+        if (v.sensitive !== undefined && typeof v.sensitive !== 'boolean') {
+          fail(`[${expectedId}] items[${i}] (${itemId}) variant "${vk}": "sensitive" must be a boolean when present`);
+        }
         for (const f of ['image', 'thumb', 'remoteImage', 'remoteThumb']) {
           if (v[f] && !isHttpsUrl(v[f]) && hasPathTraversal(v[f])) {
             fail(`[${expectedId}] items[${i}] (${itemId}) variant "${vk}" unsafe path in "${f}"`);
@@ -130,21 +140,28 @@ function validateStandardGalleryManifest(doc, expectedId, sourceLabel) {
   }
 }
 
-async function fetchRemote(urls) {
-  let lastErr;
-  for (const u of urls) {
+async function fetchAllMirrors(targets) {
+  const results = [];
+  for (const { label, url } of targets) {
     try {
-      const resp = await fetch(u, {
+      // Use GET rather than HEAD because AtomGit /raw/ API returns 404 on HEAD.
+      const resp = await fetch(url, {
+        method: 'GET',
         headers: { 'User-Agent': 'handraw-galleries-validator/1.0' },
         signal: AbortSignal.timeout(30_000),
       });
-      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-      return { url: u, resp };
+      if (!resp.ok) {
+        const status = resp.status;
+        await resp.body?.cancel().catch(() => {});
+        results.push({ label, url, ok: false, status, rateLimited: status === 429, error: `HTTP ${status}` });
+        continue;
+      }
+      results.push({ label, url, ok: true, status: resp.status, resp });
     } catch (err) {
-      lastErr = new Error(`${u}: ${err.message}`);
+      results.push({ label, url, ok: false, status: 0, rateLimited: false, error: err.message });
     }
   }
-  throw lastErr || new Error('no reachable URL');
+  return results;
 }
 
 async function main() {
@@ -208,39 +225,84 @@ async function main() {
       fail(`[${id}] source.type "${src.type}" is not supported; use standard "json" or "zip"`);
     }
 
-    const candidateUrls = [];
+    const candidateTargets = [];
+    const seenUrls = new Set();
+    const pushTarget = (label, u) => {
+      if (seenUrls.has(u)) {
+        const existing = candidateTargets.find((t) => t.url === u);
+        if (existing && !existing.label.split(',').includes(label)) {
+          existing.label = `${existing.label},${label}`;
+        }
+        return;
+      }
+      seenUrls.add(u);
+      candidateTargets.push({ label, url: u });
+    };
     if (src.url) {
       if (!isHttpsUrl(src.url)) fail(`[${id}] source.url must be an https:// URL`);
-      else candidateUrls.push(src.url);
+      else pushTarget('url', src.url);
     }
     if (src.mirrors && typeof src.mirrors === 'object') {
       for (const [mk, mv] of Object.entries(src.mirrors)) {
         if (!isHttpsUrl(mv)) fail(`[${id}] source.mirrors.${mk} must be an https:// URL`);
-        else if (!candidateUrls.includes(mv)) candidateUrls.push(mv);
+        else pushTarget(mk, mv);
       }
     }
-    if (candidateUrls.length === 0) {
+    if (candidateTargets.length === 0) {
       fail(`[${id}] source must provide at least one https:// "url" or "mirrors" entry`);
     }
 
-    if (checkRemote && candidateUrls.length > 0) {
-      try {
-        if (srcType === 'json') {
-          const { url, resp } = await fetchRemote(candidateUrls);
-          const doc = await resp.json();
-          validateStandardGalleryManifest(doc, id, url);
-          console.log(`[ok] remote ${id}: ${doc.items?.length ?? 0} items verified from ${url}`);
-        } else if (srcType === 'zip') {
-          const { url, resp } = await fetchRemote(candidateUrls);
-          const buf = Buffer.from(await resp.arrayBuffer());
-          if (buf.length < 4 || buf[0] !== 0x50 || buf[1] !== 0x4b) {
-            fail(`[${id}] ${url}: downloaded file is not a valid ZIP archive`);
-          } else {
-            console.log(`[ok] remote ${id}: valid ZIP (${(buf.length / 1024).toFixed(1)} KB) from ${url}`);
-          }
+    if (checkRemote && candidateTargets.length > 0) {
+      const results = await fetchAllMirrors(candidateTargets);
+      let validatedManifest = false;
+      let primaryItemCount = null;
+      const validMirrors = [];
+      const failedMirrors = [];
+
+      for (const r of results) {
+        if (!r.ok) {
+          failedMirrors.push(r);
+          continue;
         }
-      } catch (err) {
-        fail(`[${id}] remote check failed: ${err.message}`);
+        try {
+          if (srcType === 'json') {
+            const doc = await r.resp.json();
+            if (!validatedManifest) {
+              validateStandardGalleryManifest(doc, id, `${r.label} (${r.url})`);
+              validatedManifest = true;
+              primaryItemCount = doc.items?.length ?? 0;
+            } else {
+              if (doc?.format !== 1 || String(doc?.id || '').trim().toLowerCase() !== id) {
+                throw new Error(`manifest format/id mismatch (got format=${JSON.stringify(doc?.format)}, id=${JSON.stringify(doc?.id)})`);
+              }
+              const cnt = Array.isArray(doc?.items) ? doc.items.length : -1;
+              if (cnt !== primaryItemCount) {
+                warn(`[${id}] mirror drift on ${r.label} (${r.url}): ${cnt} items vs ${primaryItemCount} on primary`);
+              }
+            }
+            validMirrors.push(r);
+            console.log(`[ok] remote ${id} [${r.label}]: ${doc.items?.length ?? 0} items from ${r.url}`);
+          } else if (srcType === 'zip') {
+            const buf = Buffer.from(await r.resp.arrayBuffer());
+            if (buf.length < 4 || buf[0] !== 0x50 || buf[1] !== 0x4b) {
+              throw new Error('downloaded file is not a valid ZIP archive');
+            }
+            validMirrors.push(r);
+            console.log(`[ok] remote ${id} [${r.label}]: valid ZIP (${(buf.length / 1024).toFixed(1)} KB) from ${r.url}`);
+          }
+        } catch (err) {
+          failedMirrors.push({ label: r.label, url: r.url, ok: false, status: r.status, rateLimited: false, error: err.message });
+        }
+      }
+
+      if (validMirrors.length === 0) {
+        const detail = failedMirrors.map((r) => `${r.label} (${r.url}): ${r.error}`).join('; ');
+        fail(`[${id}] remote check failed on ALL ${candidateTargets.length} mirror(s): ${detail}`);
+      } else {
+        for (const r of failedMirrors) {
+          const tag = r.rateLimited ? 'rate-limited mirror' : 'dead/invalid mirror';
+          warn(`[${id}] ${tag} [${r.label}] ${r.url}: ${r.error}`);
+        }
       }
     }
   }

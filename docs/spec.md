@@ -27,7 +27,8 @@
 | `supportsRefImage` | 否 | `boolean` | 默认 `true`；设为 `true` 时支持在生图工作台作为参考图加入 |
 | `localOnly` | 否 | `boolean` | 默认 `true`（仅本机缓存，不上传至网站） |
 | `multiVariant` | 否 | `boolean` | 是否为多视角/多变体图库 |
-| `imageMirrors` | 否 | `object` | 远程图片多镜像前缀映射，如 `{"gitee": "https://.../raw/main/", "github": "https://raw.githubusercontent.com/.../main/"}`。客户端按用户所选镜像优先拉取，失败自动切备用镜像 |
+| `attribution` | 推荐 | `string` | 版权署名与许可说明（如上游作者、协议链接及素材来源限制） |
+| `imageMirrors` | 否 | `object` | 远程图片多镜像前缀映射，推荐 `{"atomgit": "https://api.atomgit.com/api/v5/repos/<owner>/<repo>/raw/", "github": "https://raw.githubusercontent.com/<owner>/<repo>/main/"}`。客户端按用户所选镜像优先拉取，失败自动切备用镜像（历史 `gitee` 仅作可选回退） |
 | `imageBaseUrl` | 否 | `string` | 单一远程图片根路径（`https://.../`）；未设置且无 `imageMirrors` 时默认以 `gallery.json` 所在目录为基准 |
 | `items` | 是 | `Item[]` | 非空素材条目数组 |
 
@@ -48,9 +49,12 @@
   "promptEn": "vintage rattan wooden armchair",
   "remoteThumb": "thumbs/chair-001.webp",
   "remoteImage": "images/chair-001.png",
+  "sensitive": false,
   "author": "YourName"
 }
 ```
+
+- **可选敏感内容标记**：`sensitive`（`boolean`，省略等同 `false`）用于标记成人向、内衣、泳装等需在客户端受安全过滤开关控制的条目；多视角条目也可在单个 `variants[]` 元素上标注。
 
 - **远程清单模式（`source.type = "json"`）**：填写 `remoteImage`（及可选 `remoteThumb`），既可以是相对路径（自动拼接 `imageMirrors` / `imageBaseUrl`），也可以是完整 `https://` 链接。客户端浏览或生图时按需下载并缓存到本机，安装过程秒级完成。
 - **离线 ZIP 模式（`source.type = "zip"`）**：填写相对路径 `image`（及可选 `thumb`），并将图片随 `gallery.json` 一起打包进 `.zip` 根目录（或单层子目录），安装后完全离线可用。
@@ -106,18 +110,18 @@
     "type": "json",
     "url": "https://raw.githubusercontent.com/you/my-gallery/main/gallery.json",
     "mirrors": {
-      "gitee": "https://gitee.com/you/my-gallery/raw/main/gallery.json",
+      "atomgit": "https://api.atomgit.com/api/v5/repos/you/my-gallery/raw/gallery.json?ref=main",
       "github": "https://raw.githubusercontent.com/you/my-gallery/main/gallery.json"
     },
     "upstreamUrl": "https://github.com/you/my-gallery",
-    "mirrorUrl": "https://gitee.com/you/my-gallery"
+    "mirrorUrl": "https://atomgit.com/you/my-gallery"
   }
 }
 ```
 
 ### `source.type` 说明（仅允许通用标准类型）
 
-1. **`json`**（推荐）：指向符合本文第一节规范的 Format 1 `gallery.json`。推荐同时在 `source.mirrors` 中提供 `gitee` 与 `github` 两个地址，方便国内外用户流畅安装。
+1. **`json`**（推荐）：指向符合本文第一节规范的 Format 1 `gallery.json`。推荐同时在 `source.mirrors` 中提供 `atomgit` 与 `github` 两个地址，方便国内外用户流畅安装（AtomGit `/raw/` API 请使用 GET 而非 HEAD）。不再推荐将 `gitee` 作为主镜像：Gitee 匿名 raw 存在单文件 ~1 MB 登录墙限制，且部分仓库可能返回 `HTTP 451` 无法直连；历史图库若保留 `gitee` 仅作可选备用回退。
 2. **`zip`**：指向离线 `.zip` 压缩包（内含 `gallery.json` 与相对路径图片，单包上限 150 MB，单图上限 25 MB，禁止包含 `..` 或绝对路径）。
 
 ### 可选商业化扩展字段（向后兼容，免费图库可省略）
