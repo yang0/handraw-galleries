@@ -9,6 +9,7 @@
   "author": "pigthree",
   "license": "Custom Attribution 1.0 (pigthree)",
   "upstreamUrl": "https://github.com/pig3three/pose-lineart-gallery",
+  "attribution": "pose-lineart-gallery by pigthree (https://github.com/pig3three/pose-lineart-gallery) — Custom Attribution 1.0 (see galleries/pose-lineart/LICENSE). 姿势线稿来源：pigthree · https://github.com/pig3three/pose-lineart-gallery",
   "promptRole": "pose",
   "supportsRefImage": true,
   "localOnly": true,

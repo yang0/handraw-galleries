@@ -9,6 +9,7 @@
   "author": "ban-ge",
   "license": "CC-BY-4.0",
   "upstreamUrl": "https://github.com/ban-ge/hanfu-pose",
+  "attribution": "hanfu-pose by ban-ge (https://github.com/ban-ge/hanfu-pose) — code MIT, original images CC BY 4.0. Images are loaded on demand directly from upstream as visual references only.",
   "promptRole": "face",
   "supportsRefImage": true,
   "localOnly": true,

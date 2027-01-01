@@ -16,6 +16,7 @@ const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'galleries', 'hanfu-pose');
 
 const UPSTREAM_REPO = 'https://github.com/ban-ge/hanfu-pose';
+const HANFU_ATTRIBUTION = 'hanfu-pose by ban-ge (https://github.com/ban-ge/hanfu-pose) — code MIT, original images CC BY 4.0. Images are loaded on demand directly from upstream as visual references only.';
 const PINNED_REF = 'ad30a9c8c683511ddc931e592a66d1bb4ccbed05';
 const RAW_BASE = `https://raw.githubusercontent.com/ban-ge/hanfu-pose/${PINNED_REF}/`;
 
@@ -159,6 +160,7 @@ function buildPoses(doc) {
     author: 'ban-ge',
     license: 'CC-BY-4.0',
     upstreamUrl: UPSTREAM_REPO,
+    attribution: HANFU_ATTRIBUTION,
     promptRole: 'pose',
     supportsRefImage: true,
     localOnly: true,
@@ -236,6 +238,7 @@ function buildCostumes(doc) {
     author: 'ban-ge',
     license: 'CC-BY-4.0',
     upstreamUrl: UPSTREAM_REPO,
+    attribution: HANFU_ATTRIBUTION,
     promptRole: 'costume',
     supportsRefImage: true,
     localOnly: true,
@@ -315,6 +318,7 @@ function buildHeads(doc) {
     author: 'ban-ge',
     license: 'CC-BY-4.0',
     upstreamUrl: UPSTREAM_REPO,
+    attribution: HANFU_ATTRIBUTION,
     promptRole: 'face',
     supportsRefImage: true,
     localOnly: true,
