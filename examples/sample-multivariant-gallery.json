@@ -14,7 +14,7 @@
   "localOnly": true,
   "multiVariant": true,
   "imageMirrors": {
-    "gitee": "https://gitee.com/yourname/turnaround-poses-demo/raw/main/",
+    "atomgit": "https://api.atomgit.com/api/v5/repos/yourname/turnaround-poses-demo/raw/?ref=main",
     "github": "https://raw.githubusercontent.com/yourname/turnaround-poses-demo/main/"
   },
   "items": [

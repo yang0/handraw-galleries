@@ -10,7 +10,7 @@
 - **方式 A（推荐）：标准声明式清单 `gallery.json`**
   - 参考 [`examples/sample-gallery.json`](examples/sample-gallery.json)（单图）或 [`examples/sample-multivariant-gallery.json`](examples/sample-multivariant-gallery.json)（多视角/多变体）。
   - 可参考官方标准适配示例仓：[yang0/handraw-gallery-ruic-poseatlas](https://github.com/yang0/handraw-gallery-ruic-poseatlas)。
-  - 强烈建议同时在 Gitee 或国内 CDN 提供镜像，并在 `gallery.json` 的 `imageMirrors` 字段中配置双镜像。
+  - 强烈建议同时在 AtomGit（国内）与 GitHub 提供镜像，并在 `gallery.json` 的 `imageMirrors` 字段中配置 `atomgit` + `github` 双镜像（历史 `gitee` 仅作可选备用回退；AtomGit `/raw/` 接口需使用 GET）。
 - **方式 B：离线整包 `.zip`**
   - 在 ZIP 根目录放入符合 Format 1 的 `gallery.json` 及对应相对路径图片（如 `images/*.webp`），单包不超过 150 MB。
 
@@ -30,7 +30,7 @@ node scripts/validate.mjs --check-remote
 确认输出 `Validation passed`。
 
 ### 4. 提交 Pull Request
-向 `yang0/handraw-galleries` 的 `main` 分支提交 PR（按 PR 模板填写信息）。GitHub Actions 会自动运行 `validate.mjs --check-remote` 校验格式与可访问性；合并后将同步至 Gitee 国内镜像。
+向 `yang0/handraw-galleries` 的 `main` 分支提交 PR（按 PR 模板填写信息）。GitHub Actions 会自动运行 `validate.mjs --check-remote` 校验格式与可访问性；合并后将同步至 AtomGit 国内镜像。
 
 ## 审核基本原则
 - **接口合规**：必须使用标准 `json` 或 `zip` 接口并通过 `validate.mjs --check-remote`。

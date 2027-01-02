@@ -13,7 +13,7 @@
   "supportsRefImage": true,
   "localOnly": true,
   "imageMirrors": {
-    "gitee": "https://gitee.com/yourname/cozy-props-demo/raw/main/",
+    "atomgit": "https://api.atomgit.com/api/v5/repos/yourname/cozy-props-demo/raw/?ref=main",
     "github": "https://raw.githubusercontent.com/yourname/cozy-props-demo/main/"
   },
   "items": [
